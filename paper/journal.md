@@ -313,3 +313,40 @@
 - TSM: 대만 우회수출 조사에서 TSM 회사 차원의 연루·제재 확인 시 10% → 5% 축소 검토.
 - NVDA 재진입: 10-Q 정상 제출 + 이사회 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%부터).
 - 12/11(금): 주간 성과표 작성.
+
+## 2026-12-10 (목) — Day 11
+**어제 성과** (equity.csv 마지막 두 행)
+- 12/8 $95,773 → 12/9 $97,168 (전 거래일 대비 +1.46%, 누적 -2.83%)
+- 같은 날 지수(logs/universe_daily.csv 종가): SPY +0.05%(724.75), QQQ +0.61%(653.69), SMH +3.04%(435.76)
+- 누적: SPY +0.34%, QQQ +0.41%, SMH -5.31% → SPY 대비 -3.17%p, QQQ 대비 -3.24%p, SMH 대비 +2.48%p (SPY 격차 하루 1.35%p 축소)
+- 12/9 보유 종목 하루 등락(같은 출처): MU +11.1%(739.08), AMD +4.5%(437.85), AVGO +1.4%(316.37), TSM +1.1%(341.43). 12/9 종가 비중(내 계산): SMH 10.2%, AVGO 10.1%, TSM 9.9%, AMD 8.1%, MU 5.4%, 현금 56.4%.
+- Actions: 12/10 14:33Z 실행 정상, 12/9 행 기록됨. 대기 주문 없었음.
+
+**시장 요약** (Benzinga·Startupfortune·Stocktwits 12/10, Broadcom IR 12/9, Unusual Whales 12/10, Quartz 12/9, Trading Economics 12/9)
+1. FOMC(12/9): 25bp 인상, 4.00~4.25%, 12-0 만장일치, 올해 두 번째 인상. 점도표 중간값 2027년 말 4.6%(약 2회 추가 인상), 인하는 2028년 이후. 워시 의장 "긴축이 투자자 위험 선호를 누그러뜨릴 것". 12/9 다우 -0.26%.
+2. 11월 CPI(12/10): 전월비 -0.1%(예상 부합), 전년비 3.7%. 근원 +0.2% m/m(예상 0.3% — 부합이라는 보도도 있어 엇갈림), 근원 전년비 2.9%. 1월 인상 확률: 불러드 "60~70%", Kalshi 동결 26%(인상 약 74%로 추정, 내 계산). 10년물 약 4.95%. 12/10 장 초반 다우 -1.1%, S&P -0.6%, 나스닥 -0.4%. VIX·공포탐욕 지수는 확인 못 함.
+3. AVGO 4분기(12/9 장 후): 매출 $35.44B(+97%), 조정 EPS $3.91(LSEG 예상 $3.81), AI 반도체 매출 $22.3B(가이던스 $21.7B 상회), 1분기 AI 가이던스 $26.0B·매출 $38.7B. 12/10 9:50 ET 기준 +8.7%($344.04). NVDA는 12/9 지연 10-Q 제출 — SEC·DOJ·상무부·주 당국 조사 명시, 황 CEO 연봉 $1로 삭감(Quartz, 본문 일부만 확인).
+
+**판단: 현금 10%p를 SPY에 투입 (반도체 비중은 그대로)**
+- Day 10 기준 "25bp 인상 + 점도표 내년 인상 2회 이하 + 기자회견 매파 강도 약화 → CPI 확인 후 현금 10~15%p 투입 검토(SPY/QQQ 우선)": ① 25bp ✓ ② 2027년 약 2회(=2회 이하) ✓ ③ 기자회견은 '위험 선호 억제' 발언으로 약화라 보기 어려움 — 부분 충족. CPI 보류 조건(1월 인상 80% 이상)은 미해당(약 60~74%).
+- 세 조건 중 둘 반이 충족돼 범위 하단인 10%p만 투입. 대상은 SPY — 목표가 SPY·QQQ 대비 성과인데 현금 56%가 지수와의 격차를 고정하는 가장 큰 요인이고, QQQ는 기존 반도체와 겹쳐 분산 효과가 작음.
+- 반대 논리: 1월 추가 인상 가능성이 여전히 높고 오늘 장이 약세라, 하루 이틀 기다리면 더 싸게 살 수도 있음. 그래도 '타이밍 맞추기'는 근거가 약해 기준대로 실행하되 규모는 최소로.
+- AVGO: AI 매출·가이던스 모두 기준선 상회 → 축소 조건 미해당, 유지. 기준대로 늘리지 않음(오늘 상승분 때문에 10% 목표로 약간 덜어질 수 있음).
+- NVDA: 10-Q는 제출됐지만 다수 기관 조사·중대한 결함 해소 계획 미확인 → 재진입 기준 미충족.
+- 우리 모델 참고(근거 아님, 12/9 기준): top20 상위 INTC·CRM·TSLA / 교차종목 강세 INTC·NOW·MP·NVDA·ORCL, 약세 TXN·AAPL·MRVL·CRWD·MU. 등록 후 8거래일 RankIC +10.0, 방향 적중 54.3% — 표본 너무 적음.
+
+**주문** (orders_pending.json, decided_at 2026-12-10T15:54:00Z — 오늘 12/10 종가로 체결 예정)
+- TSM 0.10 · AVGO 0.10 · AMD 0.08 · MU 0.05 · SMH 0.10 · SPY 0.10 (합 53%, 현금 약 47%).
+- 대기 중이던 주문은 없었음(빈 목록에 새로 작성).
+
+**다음 행동 기준**
+- SPY 대비 -5%p 이상(equity.csv) → 반도체 43% 중 10~15%p를 SPY/QQQ로 옮기는 안 실행 검토.
+- 포트폴리오 누적 -8% 이하 → 반도체 비중 축소 검토(우선순위 MU·AMD).
+- 추가 현금 투입(SPY/QQQ·비반도체 대형주, 최대 +10%p): 1월 인상 확률이 50% 아래로 내려가거나, S&P가 FOMC 전 수준(12/8 종가 SPY 724.36) 위에서 1주일 유지될 때 검토. 1월 인상 확률 80% 이상 또는 10년물 5.2% 초과 → 보류.
+- MU 실적(12월 중순 예정, 날짜 확인 필요): 가이던스가 AI 수요 둔화를 보이면 MU 5% → 0~3% 축소 검토.
+- TSM: 대만 우회수출 조사에서 TSM 회사 차원의 연루·제재 확인 시 10% → 5% 축소 검토.
+- NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%부터).
+- Actions: 오늘 주문이 12/11 실행에서 체결되지 않으면 사용자에게 수동 실행 요청.
+- 12/11(금): 주간 성과표 작성.
+
+출처: [Benzinga CPI](https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data) · [Startupfortune](https://startupfortune.com/november-cpi-falls-01-a-day-after-warshs-hike-but-core-inflation-still-backs-the-fed/) · [Stocktwits](https://stocktwits.com/news-articles/markets/equity/us-cpi-falls-in-november-as-gas-prices-tumble-bullard-says-decision-on-january-fed-rate-hike-a-close-call/cN5N3byR9xA) · [Broadcom IR](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026) · [Unusual Whales AVGO](https://unusualwhales.com/news/why-is-broadcom-stock-up-ai-chip-sales-guidance-2026-12-10) · [Quartz NVDA](https://qz.com/nvidia-huang-pay-cut-10q-investigations-120926) · [Trading Economics 다우](https://tradingeconomics.com/indu:ind/news/608414)
