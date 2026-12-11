@@ -153,9 +153,10 @@ def run(log_dir="logs", report_dir="reports", tickers=None, fetch=None, now_et=N
     except Exception:
         pass
     rows = []
+    stamp = str(pd.Timestamp.now(tz="UTC").tz_localize(None))
     for t in tickers:
         try:
-            rows += summarize(t, fetch(t, "30m"), fetch(t, "1d"), now_et)
+            rows += [dict(r, run_at=stamp) for r in summarize(t, fetch(t, "30m"), fetch(t, "1d"), now_et)]
         except Exception as e:
             print(f"⚠️ [{t}] 세션 섀도 실패({e}) — 건너뜀")
     os.makedirs(log_dir, exist_ok=True)
