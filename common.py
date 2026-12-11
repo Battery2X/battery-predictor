@@ -1111,17 +1111,15 @@ def _append_predictions_impl(name, rows):
     _m = eff_pd.isna()
     if _m.any():
         eff_pd[_m] = new_df.loc[_m, 'run_date'].apply(_fallback_price_date)
-    _dup = (new_df.assign(_d=new_df['run_date'].dt.date).duplicated(['_d', 'ticker', 'horizon_days'])
-            | pd.DataFrame({'_p': eff_pd.dt.date, 't': new_df['ticker'], 'h': new_df['horizon_days']}).duplicated())
+    # v47: 키는 '종가 기준일(price_date, 없으면 실행일 직전 영업일)' 하나로 통일. 실행일(UTC 날짜) 키는
+    # 장 마감 후 여러 슬롯 실행에서 '같은 UTC 날짜·다른 종가'의 정상 예측을 버릴 수 있어 뺐다.
+    _dup = pd.DataFrame({'_p': eff_pd.dt.date, 't': new_df['ticker'], 'h': new_df['horizon_days']}).duplicated()
     if _dup.any():
         print(f"ℹ️ [{name}] 한 배치 안의 중복 {int(_dup.sum())}건 제거")
         new_df = new_df[~_dup.values]
 
     if not df.empty:
         df_tk = _tk(df['ticker'])
-        existing_keys = set(
-            zip(df['run_date'].dt.date, df_tk, df['horizon_days'])
-        )
         # v25: '같은 종가 기준' 예측도 중복으로 본다(토요일 실행과 월요일 실행은 둘 다 금요일 종가 기준 =
         # 같은 정보). 구 로그 행은 price_date가 없어 폴백(직전 영업일)으로 계산.
         df_pd = df['price_date'].copy()
@@ -1129,12 +1127,14 @@ def _append_predictions_impl(name, rows):
         if miss.any():
             df_pd[miss] = df.loc[miss, 'run_date'].apply(_fallback_price_date)
         existing_pd_keys = set(zip(df_pd.dt.date, df_tk, df['horizon_days']))
-        dup_mask = new_df.apply(
-            lambda r: ((r['run_date'].date(), r['ticker'], r['horizon_days']) in existing_keys) or
-                      (pd.notna(r['price_date']) and
-                       (r['price_date'].date(), r['ticker'], r['horizon_days']) in existing_pd_keys),
-            axis=1
-        )
+        new_eff = new_df['price_date'].copy()
+        _nm = new_eff.isna()
+        if _nm.any():
+            new_eff[_nm] = new_df.loc[_nm, 'run_date'].apply(_fallback_price_date)
+        dup_mask = pd.Series(
+            [(pd.Timestamp(p).date() if pd.notna(p) else None, t, h) in existing_pd_keys
+             for p, t, h in zip(new_eff, new_df['ticker'], new_df['horizon_days'])],
+            index=new_df.index)
         n_skipped = int(dup_mask.sum())
         if n_skipped > 0:
             print(f"ℹ️ [{name}] 오늘 이미 기록된 예측 {n_skipped}건 스킵 (같은 날 재실행 방지)")
@@ -1143,20 +1143,26 @@ def _append_predictions_impl(name, rows):
     if new_df.empty:
         return
 
-    combined = pd.concat([df, new_df], ignore_index=True)
+    combined = pd.concat([df.assign(_is_new=False), new_df.assign(_is_new=True)], ignore_index=True)
 
     # 안전장치 2: 저장 직전 최종 중복 제거 (레이스 컨디션 대비)
+    # v47: 종가 기준일 키로 통일(위 안전장치 1과 같은 규칙). 구 로그 행은 실행일 직전 영업일로 폴백.
     combined['_run_date_parsed'] = pd.to_datetime(combined['run_date'])
-    combined['_run_date_only'] = combined['_run_date_parsed'].dt.date
-    combined = combined.sort_values('_run_date_parsed')
+    _eff = pd.to_datetime(combined['price_date'], errors='coerce')
+    _em = _eff.isna()
+    if _em.any():
+        _eff[_em] = combined.loc[_em, '_run_date_parsed'].apply(_fallback_price_date)
+    combined['_run_date_only'] = pd.to_datetime(_eff).dt.date
+    combined['_tk_key'] = _tk(combined['ticker'])
+    # 기존 로그 행은 절대 지우지 않는다(과거 표본을 조용히 바꾸지 않기 위해). 새로 들어온 행만 탈락 대상.
+    combined = combined.sort_values(['_is_new', '_run_date_parsed'], kind='stable')
     before_n = len(combined)
-    combined = combined.groupby(
-        ['_run_date_only', 'ticker', 'horizon_days'], as_index=False
-    ).head(1)
+    _dupk = combined.duplicated(['_run_date_only', '_tk_key', 'horizon_days'], keep='first')
+    combined = combined[~(_dupk & combined['_is_new'])]
     after_n = len(combined)
     if before_n != after_n:
         print(f"⚠️ [{name}] 저장 직전 레이스 컨디션 중복 {before_n - after_n}건 추가 제거")
-    combined = combined.drop(columns=['_run_date_parsed', '_run_date_only'])
+    combined = combined.drop(columns=['_run_date_parsed', '_run_date_only', '_tk_key', '_is_new'])
     combined = combined.sort_values('run_date').reset_index(drop=True)
 
     save_log(name, combined)

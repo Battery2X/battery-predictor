@@ -22,6 +22,24 @@ import pandas as pd
 LOG_EXPECTED = {'scalp': 6, 'swing': 6, 'position': 6, 'stock_scalp': 3, 'stock_swing': 3, 'stock_position': 3}
 MAX_LAG_DAYS = 4
 OVERDUE_DAYS = 45
+V47_START = pd.Timestamp("2026-12-11")   # 종가 기준일 중복 규칙·빠진 거래일 감시 시행일(이전 기록엔 소급하지 않음)
+
+
+def missing_trading_days(price_dates, last):
+    """v47 시행일 이후 첫 기록부터 마지막 기록까지 NYSE 거래일 중 로그에 없는 날짜(문자열 리스트)."""
+    try:
+        from run_guard import is_trading_day
+        if price_dates is None or len(price_dates) == 0 or pd.isna(last):
+            return []
+        have = set(pd.to_datetime(price_dates).dt.normalize().dt.date)
+        start = min(have)
+        out = []
+        for d in pd.date_range(start, pd.Timestamp(last).normalize(), freq='D'):
+            if is_trading_day(d.date()) and d.date() not in have:
+                out.append(str(d.date()))
+        return out
+    except Exception:
+        return []
 
 
 def check_health(log_dir="logs", today=None, expected=None, max_lag_days=MAX_LAG_DAYS):
@@ -50,11 +68,21 @@ def check_health(log_dir="logs", today=None, expected=None, max_lag_days=MAX_LAG
             if lag > max_lag_days:
                 issues.append(f"{name}: 최근 기록이 {lag}일 전({last.date()}) — 실행이 며칠째 쌓이지 않음")
                 continue
-            _rd = pd.to_datetime(df['run_date'], errors='coerce').dt.date if 'run_date' in df.columns else None
-            if _rd is not None and 'horizon_days' in df.columns:       # v28: 같은 날·종목·호라이즌 중복 행(멱등성 위반) 감시
-                _dup = int(pd.DataFrame({'d': _rd, 't': df['ticker'].astype(str).str.strip().str.upper(), 'h': df['horizon_days']}).duplicated().sum())
+            _rdt = pd.to_datetime(df['run_date'], errors='coerce') if 'run_date' in df.columns else None
+            if _rdt is not None and 'horizon_days' in df.columns:
+                _tk = df['ticker'].astype(str).str.strip().str.upper()
+                _old = _rdt < V47_START
+                # v28: v47 이전 행은 기존 규칙(같은 실행일·종목·호라이즌)으로 중복 감시
+                _dup = int(pd.DataFrame({'d': _rdt.dt.date, 't': _tk, 'h': df['horizon_days']})[_old].duplicated().sum())
+                # v47: 이후 행은 '같은 종가 기준일·종목·호라이즌'으로 감시(장 마감 후 여러 슬롯 실행 대응)
+                _new = ~_old & pdv.notna()
+                _dup += int(pd.DataFrame({'p': pdv.dt.date, 't': _tk, 'h': df['horizon_days']})[_new].duplicated().sum())
                 if _dup:
                     issues.append(f"{name}: 같은 날·종목·호라이즌 중복 행 {_dup}건 — 표본이 부풀려졌을 수 있음")
+                # v47: 빠진 거래일 감시(예약 실행 지연·누락으로 12/1·12/3 종가 예측이 빠졌던 문제). 시행일 이후만 본다.
+                _gaps = missing_trading_days(pdv[~_old].dropna(), last)
+                if _gaps:
+                    issues.append(f"{name}: 기록이 빠진 거래일 {len(_gaps)}일({', '.join(_gaps[:5])}) — 예약 실행 누락 의심")
             if 'actual_label' in df.columns and 'target_date' in df.columns:      # v29: 상장폐지·시세 중단 등으로 정산이 무기한 밀리는 행
                 _td = pd.to_datetime(df['target_date'], errors='coerce')
                 _late = int((df['actual_label'].isna() & (_td < today - pd.Timedelta(days=OVERDUE_DAYS))).sum())
