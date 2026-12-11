@@ -1,11 +1,14 @@
 name: Run Leveraged ETF & Stock Predictor
 on:
   schedule:
-    # 매 정각은 GitHub 서버 부하로 지연되기 쉬워서 17분에 배치.
-    # UTC 00:17 = 한국시간(KST) 09:17.
-    # 화~토(2-6)에 실행 => 미국장 월~금 마감분을 다음날 아침에 반영.
-    - cron: '17 0 * * 2-6'
-  workflow_dispatch: # 수동 실행 버튼도 그대로 유지
+    # v47: GitHub 예약이 6~21시간 늦거나 빠지는 일이 잦아져(12/1·12/3 종가 예측 누락) 장 마감 후 3개 슬롯으로 바꿈.
+    # 각 슬롯은 run_guard.py 가 먼저 '이미 처리했는지 / 종가가 시세에 올라왔는지'를 보고, 아니면 조용히 건너뛴다.
+    # UTC 01:23·04:23·08:23 = KST 10:23·13:23·17:23 = 미국 동부(겨울) 20:23·23:23·03:23. 화~토(UTC) = 미국 월~금 종가.
+    # 마지막 슬롯(08:23)은 데이터 확인이 안 돼도 실행한다(하루를 통째로 놓치지 않게).
+    - cron: '23 1 * * 2-6'
+    - cron: '23 4 * * 2-6'
+    - cron: '23 8 * * 2-6'
+  workflow_dispatch: # 수동 실행 버튼도 그대로 유지(가드를 건너뛰고 항상 실행)
 
 # 동시에 두 실행이 겹치면 logs/ 커밋이 서로 충돌해서 기록이 유실될 수 있음
 # (실제로 겪었던 문제). 새 실행이 들어오면 이전 실행이 끝날 때까지 대기시켜서
@@ -40,8 +43,18 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      # v47: 같은 종가를 두 번 처리하지 않고, 종가가 아직 안 올라왔으면 다음 슬롯으로 미룬다.
+      - name: 🛂 실행 가드 (run_guard.py — 이미 처리했거나 종가 미반영이면 이번 슬롯은 건너뜀)
+        id: guard
+        env:
+          FORCE_RUN: ${{ github.event_name == 'workflow_dispatch' }}
+          LAST_SLOT: ${{ github.event.schedule == '23 8 * * 2-6' }}
+          PYTHONUNBUFFERED: "1"
+        run: python run_guard.py
+
       # ---- 레버리지/인버스 ETF (TQQQ/SQQQ, SOXL/SOXS, SPXL/SPXS) ----
       - name: ⚡ 단타 분석 실행 (predict_scalp.py, 1일 호라이즌)
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 10   # v29: 시세 서버 무응답 등으로 한 단계가 멈춰도 나머지 단계와 로그 커밋이 진행되게
         env:
@@ -50,6 +63,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python predict_scalp.py
       - name: 📈 스윙 분석 실행 (predict_swing.py, 5일 호라이즌)
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 10   # v29: 시세 서버 무응답 등으로 한 단계가 멈춰도 나머지 단계와 로그 커밋이 진행되게
         env:
@@ -58,6 +72,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python predict_swing.py
       - name: 🏔️ 포지션 분석 실행 (predict_position.py, 20일 호라이즌)
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 10   # v29: 시세 서버 무응답 등으로 한 단계가 멈춰도 나머지 단계와 로그 커밋이 진행되게
         env:
@@ -68,6 +83,7 @@ jobs:
 
       # ---- 개별 종목 (AAPL/NVDA/TSLA) ----
       - name: 🍎 종목-단타 분석 실행 (predict_stock_scalp.py, 1일 호라이즌)
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 10   # v29: 시세 서버 무응답 등으로 한 단계가 멈춰도 나머지 단계와 로그 커밋이 진행되게
         env:
@@ -76,6 +92,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python predict_stock_scalp.py
       - name: 🍎 종목-스윙 분석 실행 (predict_stock_swing.py, 5일 호라이즌)
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 10   # v29: 시세 서버 무응답 등으로 한 단계가 멈춰도 나머지 단계와 로그 커밋이 진행되게
         env:
@@ -84,6 +101,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python predict_stock_swing.py
       - name: 🍎 종목-포지션 분석 실행 (predict_stock_position.py, 20일 호라이즌)
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 10   # v29: 시세 서버 무응답 등으로 한 단계가 멈춰도 나머지 단계와 로그 커밋이 진행되게
         env:
@@ -94,6 +112,7 @@ jobs:
 
       # ---- 쉬운 요약 리포트 (6개 실행 후, 로그는 읽기만 함 → 검증 시계 영향 없음) ----
       - name: 🧪 확장 종목 규칙 상태 + 실전 전략 시뮬레이션 + 교차종목 다음날 예측 기록 (v39·v40, 방향 모델 무관)
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 20
         env:
@@ -107,6 +126,7 @@ jobs:
           python session_shadow.py daily logs reports || true   # v46: 23x5 세션 분리 섀도 기록·일봉 오염 감사(모델 입력 아님)
 
       - name: 🧭 쉬운 요약 리포트 (daily_summary.py, 위험판·일정·핫이슈·뉴스)
+        if: steps.guard.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 10   # v29: 시세 서버 무응답 등으로 한 단계가 멈춰도 나머지 단계와 로그 커밋이 진행되게
         env:
@@ -117,6 +137,7 @@ jobs:
         run: python daily_summary.py
 
       - name: 📝 예측 로그 커밋 (실전 적중률 추적용 + 저장소 활성 상태 유지)
+        if: steps.guard.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -125,7 +146,7 @@ jobs:
           python push_logs.py "${GITHUB_REF_NAME}" "chore: update prediction logs [skip ci]" logs reports paper
 
       - name: 🛟 push 실패 시 로그 보존 (artifact)
-        if: failure()
+        if: failure() && steps.guard.outputs.run == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: rescue-logs
@@ -135,7 +156,7 @@ jobs:
 
       # ---- 건강 점검: 분석 단계가 전부 continue-on-error 라서 '조용한 실패'를 여기서 잡는다 (v27) ----
       - name: 🩺 실행 건강 점검 (health_check.py — 로그 누락·정체 시 텔레그램 알림 + 실패 처리)
-        if: always()
+        if: always() && steps.guard.outputs.run == 'true'
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
