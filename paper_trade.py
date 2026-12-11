@@ -69,6 +69,44 @@ def get_prices(tickers, start, fetch):
     return out
 
 
+def check_order(targets, rules, drawdown=None):
+    """v46: 주문 목표 비중이 paper/rules.json 규칙을 지키는지. 반환: 위반 사유 목록(빈 목록 = 통과).
+    rules 가 없거나 깨져 있으면 검사하지 않는다(기존 동작 유지)."""
+    if not rules:
+        return []
+    bad = []
+    tg = {t: float(w) for t, w in targets.items() if float(w) > 0}
+    idx_etf = set(rules.get("index_etfs", []))
+    for t, w in tg.items():
+        cap = rules.get("max_index_etf", 1.0) if t in idx_etf else rules.get("max_single", 1.0)
+        if w > cap + 1e-9:
+            bad.append(f"{t} {w:.0%} > 한 종목 상한 {cap:.0%}")
+    for g, members in (rules.get("groups") or {}).items():
+        gw = sum(w for t, w in tg.items() if t in set(members))
+        cap = (rules.get("group_max") or {}).get(g)
+        if cap is not None and gw > cap + 1e-9:
+            bad.append(f"{g} 묶음 {gw:.0%} > 상한 {cap:.0%}")
+    inv = sum(tg.values())
+    lo, hi = rules.get("min_invested", 0.0), rules.get("max_invested", 1.0)
+    trig = rules.get("drawdown_trigger")
+    if drawdown is not None and trig is not None and drawdown <= trig:
+        hi = min(hi, rules.get("max_invested_in_drawdown", hi))
+        lo = min(lo, hi)
+    if inv < lo - 1e-9:
+        bad.append(f"투자 비중 {inv:.0%} < 하한 {lo:.0%}(현금 과다)")
+    if inv > hi + 1e-9:
+        bad.append(f"투자 비중 {inv:.0%} > 상한 {hi:.0%}")
+    return bad
+
+
+def current_drawdown(eq):
+    try:
+        v = eq["value"].astype(float)
+        return float(v.iloc[-1] / v.cummax().iloc[-1] - 1) if len(v) else None
+    except Exception:
+        return None
+
+
 def fill(state, order, prices):
     """order: {decided_at, targets:{t:w}, note}. 반환: (state, trades, fill_date) 또는 (state, [], None) — 아직 체결 불가."""
     dec = pd.Timestamp(order["decided_at"])
@@ -148,10 +186,20 @@ def run(paper_dir="paper", report_dir="reports", fetch=None, start="2026-10-01")
         return None
     if isinstance(orders, dict):
         orders = [orders]
+    rules = _read_json(os.path.join(paper_dir, "rules.json"), {})
+    ep0 = os.path.join(paper_dir, "equity.csv")
+    dd = current_drawdown(pd.read_csv(ep0)) if os.path.exists(ep0) else None
+    eff = (rules or {}).get("effective", "")
+    rejected = []
     tick = set(state["positions"]) | set(BENCH) | {t for o in orders for t in o.get("targets", {})}
     prices = get_prices(tick, start, fetch)
     done, keep = [], []
     for o in sorted(orders, key=lambda o: o["decided_at"]):
+        why = check_order(o.get("targets", {}), rules, dd) if o["decided_at"][:10] >= eff else []   # 규칙 시행 전 주문은 예외
+        if why:
+            rejected.append({**o, "rejected": why})
+            print(f"⛔ 주문({o['decided_at']}) 규칙 위반으로 체결 안 함: " + " · ".join(why))
+            continue
         state, tr, d = fill(state, o, prices)
         if d is None:
             keep.append(o)
@@ -166,6 +214,9 @@ def run(paper_dir="paper", report_dir="reports", fetch=None, start="2026-10-01")
     if done:
         hp = os.path.join(paper_dir, "orders_filled.json")
         _write_json(hp, (_read_json(hp, []) or []) + done)
+    if rejected:
+        rp = os.path.join(paper_dir, "orders_rejected.json")
+        _write_json(rp, (_read_json(rp, []) or []) + rejected)
     row = mark(state, prices)
     txt = ""
     if row:
@@ -173,7 +224,9 @@ def run(paper_dir="paper", report_dir="reports", fetch=None, start="2026-10-01")
         eq = pd.read_csv(ep) if os.path.exists(ep) else pd.DataFrame()
         eq = pd.concat([eq, pd.DataFrame([row])], ignore_index=True).drop_duplicates("date", keep="last").sort_values("date")
         eq.to_csv(ep, index=False)
-        txt = status_text(state, eq)
+        txt = status_text(state, eq, prices=prices, rules=rules)
+        if rejected:
+            txt += "\n⛔ 규칙 위반 주문 " + str(len(rejected)) + "건 미체결(paper/orders_rejected.json)"
         os.makedirs(report_dir, exist_ok=True)
         with open(os.path.join(report_dir, "paper_status.txt"), "w", encoding="utf-8") as f:
             f.write(txt + "\n")
@@ -181,7 +234,7 @@ def run(paper_dir="paper", report_dir="reports", fetch=None, start="2026-10-01")
     return state, row, txt
 
 
-def status_text(state, eq):
+def status_text(state, eq, prices=None, rules=None):
     last = eq.iloc[-1]
     ini = state["initial"]
     L = [f"🧾 Claude 모의투자 (가상 $100,000 · 실제 돈·매매 권유 아님) 기준 {last['date']}",
@@ -189,8 +242,21 @@ def status_text(state, eq):
     bs = [f"{c[6:]} {(last[c] / ini - 1) * 100:+.2f}%" for c in eq.columns if c.startswith("bench_") and pd.notna(last[c])]
     if bs:
         L.append("같은 기간 지수: " + " · ".join(bs))
+    if "bench_SPY" in eq.columns and pd.notna(last.get("bench_SPY")):
+        half = 0.5 + 0.5 * last["bench_SPY"] / ini          # v46: 현금 50% 반영 기준(SPY 50% + 현금 50%)
+        L.append(f"현금 반영 기준(SPY50+현금50) {(half - 1) * 100:+.2f}% · SPY 대비 {(last['value'] / ini - 1) * 100 - (last['bench_SPY'] / ini - 1) * 100:+.2f}%p")
     if len(eq) >= 2:
-        L.append(f"전일 대비 {(last['value'] / eq.iloc[-2]['value'] - 1) * 100:+.2f}%")
+        L.append(f"전일 대비 {(last['value'] / eq.iloc[-2]['value'] - 1) * 100:+.2f}% · 고점 대비 {current_drawdown(eq) * 100:+.2f}%")
+    stop = (rules or {}).get("name_stop_review")
+    if prices and stop is not None:
+        hit = []
+        for t, p in state["positions"].items():
+            if t in prices and len(prices[t]) and p.get("cost"):
+                r = float(prices[t].iloc[-1]) / p["cost"] - 1
+                if r <= stop:
+                    hit.append(f"{t} {r * 100:+.1f}%")
+        if hit:
+            L.append(f"⚠️ 평균단가 대비 {stop * 100:.0f}% 이하(축소 검토 의무): " + ", ".join(hit))
     return "\n".join(L)
 
 

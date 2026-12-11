@@ -104,6 +104,7 @@ jobs:
           python xs_predictor.py daily logs reports || true
           python xs_top20.py daily logs reports || true
           python paper_trade.py run paper reports || true
+          python session_shadow.py daily logs reports || true   # v46: 23x5 세션 분리 섀도 기록·일봉 오염 감사(모델 입력 아님)
 
       - name: 🧭 쉬운 요약 리포트 (daily_summary.py, 위험판·일정·핫이슈·뉴스)
         continue-on-error: true

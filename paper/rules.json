@@ -1,0 +1,24 @@
+{
+ "version": "v46",
+ "effective": "2026-12-11",
+ "why": "Day1~11 손실 -2.83%(12/9) 중 NVDA 한 종목이 -$1,806(64%), 반도체 묶음 전체가 손실 전부. 현금 50%는 손실 원인이 아니었지만 지수를 따라잡을 여력을 막음. 후임 3명(ChatGPT·Gemini·Perplexity) 모두 단일 종목·섹터 상한과 현금 반영 벤치마크를 제안.",
+ "max_single": 0.08,
+ "index_etfs": ["SPY", "QQQ", "IVV", "VOO", "VTI"],
+ "max_index_etf": 0.40,
+ "groups": {
+  "semis": ["SMH", "SOXX", "NVDA", "AMD", "AVGO", "TSM", "MU", "INTC", "ASML", "AMAT", "LRCX", "KLAC", "MRVL", "QCOM", "TXN", "ADI", "ARM", "TER", "MPWR", "NXPI", "MCHP", "ON", "ALAB"]
+ },
+ "group_max": {"semis": 0.30},
+ "min_invested": 0.60,
+ "max_invested": 1.0,
+ "drawdown_trigger": -0.08,
+ "max_invested_in_drawdown": 0.50,
+ "name_stop_review": -0.12,
+ "notes": [
+  "체결은 그대로 '결정 이후 첫 정규장 종가(16:00 ET 종가 경매)'. 23x5 야간·프리 가격으로는 체결하지 않음(스프레드 넓고 일봉 시가 정의가 바뀔 수 있음 — 후임 3명 모두 동의).",
+  "규칙 위반 주문은 체결하지 않고 paper/orders_rejected.json 에 이유와 함께 보관.",
+  "보유 종목이 평균단가 대비 -12% 이하이면 다음 판단에서 축소 여부를 반드시 저널에 적는다(자동 매도는 아님).",
+  "평가액이 고점 대비 -8% 이하이면 주식 비중 50% 이하로만 주문 가능.",
+  "단일 종목 8%, 지수 ETF(SPY·QQQ 등) 한 종목 40%, 반도체 묶음(SMH 포함) 30%, 투자 비중 60~100%(현금 40% 이하)."
+ ]
+}

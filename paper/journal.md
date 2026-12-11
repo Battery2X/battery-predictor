@@ -350,3 +350,41 @@
 - 12/11(금): 주간 성과표 작성.
 
 출처: [Benzinga CPI](https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data) · [Startupfortune](https://startupfortune.com/november-cpi-falls-01-a-day-after-warshs-hike-but-core-inflation-still-backs-the-fed/) · [Stocktwits](https://stocktwits.com/news-articles/markets/equity/us-cpi-falls-in-november-as-gas-prices-tumble-bullard-says-decision-on-january-fed-rate-hike-a-close-call/cN5N3byR9xA) · [Broadcom IR](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026) · [Unusual Whales AVGO](https://unusualwhales.com/news/why-is-broadcom-stock-up-ai-chip-sales-guidance-2026-12-10) · [Quartz NVDA](https://qz.com/nvidia-huang-pay-cut-10q-investigations-120926) · [Trading Economics 다우](https://tradingeconomics.com/indu:ind/news/608414)
+
+## 2026-12-11 (금) — 운용 규칙 v46 전환 (사용자 요청: "적자니 모의투자 방식 수정")
+**손실 원인 분해** (trades.csv 체결가 + logs/universe_daily.csv 12/9 종가, 비용 포함 · 내 계산)
+
+| 종목 | 손익 |
+|---|---|
+| NVDA | -$1,806 (전체 손실의 64%) |
+| TSM | -$600 |
+| SMH | -$532 |
+| AMD | -$273 |
+| AVGO | +$153 |
+| MU | +$225 |
+| 합계 | -$2,832 (= equity.csv 12/9 누적 -2.83%와 일치) |
+
+- 손실 전부가 반도체 묶음, 그중 2/3가 NVDA 한 종목(악재 후 151·130달러 두 번에 나눠 매도). 현금 50%는 SPY가 +0.3%로 거의 제자리라 손실 원인은 아니었음. 다만 반등이 와도 지수를 따라잡기 어려운 구조.
+- 같은 기간 SMH -5.3%보다는 2.5%p 나음 → "반도체를 골라 잘못 샀다"기보다 "반도체에 너무 몰았다"가 정확함.
+
+**후임 교차 검토** (ChatGPT·Gemini·Perplexity, 같은 질문) — 세 곳 공통: ① 체결은 정규장 종가 유지(야간·프리 체결 금지) ② 단일 종목·섹터 상한(단일 5~15%, 반도체 25~30%) ③ 현금 비중을 반영한 벤치마크(50% SPY + 50% 현금) 병행 ④ 3주 성과로 전략 판정 금지. Perplexity는 개별주 비용 10~20bp 가정도 권함(미반영, 감도 확인만 후보).
+
+**새 규칙** (paper/rules.json — paper_trade.py가 주문마다 자동 검사, 위반 주문은 체결 안 하고 paper/orders_rejected.json에 보관)
+- 단일 종목 8% 이하 · 지수 ETF(SPY·QQQ 등) 한 종목 40% 이하
+- 반도체 묶음(SMH 포함) 30% 이하
+- 투자 비중 60~100%(현금 40% 이하)
+- 평가액이 고점 대비 -8% 이하면 투자 비중 50% 이하로만 주문
+- 보유 종목이 평균단가 대비 -12% 이하이면 다음 판단에서 축소 여부를 저널에 반드시 적음(자동 매도 아님)
+- 체결 규칙은 그대로: 결정 이후 첫 정규장 16:00 ET 종가, 편도 5bp. 23x5 야간·프리 가격으로는 체결하지 않음.
+- 상태 리포트에 'SPY50+현금50' 기준과 고점 대비 낙폭을 추가.
+
+**주문** (decided_at 2026-12-11T10:40:00Z → 12/11 종가 체결 예정. 앞선 Day 11 주문은 12/10 종가로 먼저 체결된 뒤 이 주문이 적용됨)
+- SPY 0.30 · QQQ 0.10 · TSM 0.08 · AVGO 0.08 · AMD 0.05 · MU 0.03 · SMH 0.06 (합 70%, 현금 약 30%, 반도체 30%)
+- MU는 12월 중순 실적 전이라 3%로 낮춤. 반대 논리: 반도체가 12/9부터 반등 중이라 지금 줄이면 반등을 덜 먹을 수 있음. 그래도 한 섹터 43%는 이번 손실을 만든 구조 자체라 규칙을 먼저 지킴.
+
+**다음 행동 기준**
+- rules.json 범위 안에서만 주문. 규칙을 바꾸려면 저널에 이유를 먼저 적고 rules.json을 고친 뒤 다음 날부터 적용.
+- 평균단가 대비 -12% 이하 종목 → 축소 여부 기록 의무.
+- 고점 대비 -8% → 투자 비중 50% 이하.
+- NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%).
+- 주간 성과표(금요일)에는 SPY·QQQ·SMH와 'SPY50+현금50'을 같이 적음.

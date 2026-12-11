@@ -293,10 +293,20 @@ def drop_partial_us_bar(df, now_et=None):
     if df is None or len(df) == 0:
         return df
     now_et = now_et or datetime.now(US_EASTERN)
-    last_date = pd.Timestamp(df.index[-1]).normalize()
-    if last_date == pd.Timestamp(now_et.date()) and now_et.time() < dtime(16, 0):
-        return df.iloc[:-1]
-    return df
+    today = pd.Timestamp(now_et.date())
+    idx = pd.DatetimeIndex(df.index)
+    if idx.tz is not None:
+        idx = idx.tz_localize(None)
+    d = idx.normalize()
+    # v46 (23x5): 2026-12-06부터 야간 세션(21:00 ET~)의 체결은 '다음 거래일'로 배정된다.
+    # 벤더가 그 시각에 '내일 날짜' 봉을 만들면 위 규칙(오늘 봉만 검사)으로는 못 걸러서,
+    # 정규장 16:00 ET 마감이 아직 오지 않은 날짜의 봉(오늘 장중 + 미래 날짜)을 모두 버린다.
+    future = d > today
+    partial_today = (d == today) & (now_et.time() < dtime(16, 0))
+    keep = ~(future | partial_today)
+    if keep.all():
+        return df
+    return df.loc[keep]
 
 
 def clean_price_frame(df):
