@@ -462,7 +462,7 @@
 - MU 실적(12/17 장 후): 가이던스가 AI 메모리 수요 둔화를 보이면 MU 3% → 0%. 강해도 반도체 30% 상한 때문에 늘리지 않음.
 - 평균단가 대비 -12% 이하 종목(현재 TSM -8.3%가 가장 가까움) → 축소 여부 기록.
 - 고점 대비 -8% 이하($92,095 이하) → 투자 비중 50% 이하로만 주문.
-- 현금 30% 추가 투입(최대 10%p, 비반도체): 1월 인상 확률 50% 미만 또는 S&P가 7,250(12/8 무렵 수준, 확인 필요) 위에서 1주일 유지될 때 검토. 1월 인상 확률 80% 이상 또는 10년물 5.2% 초과 → 보류.
+- 현금 30% 추가 투입(최대 10%p, 비반도체): 1월 인상 확률 50% 미만 또는 SPY가 FOMC 전 12/8 종가 724.36 위에서 1주일 유지될 때 검토. 1월 인상 확률 80% 이상 또는 10년물 5.2% 초과 → 보류.
 - NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%).
 
 출처: [La Nación/AP 12/11](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/) · [TipRanks 12/14](https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses) · [Vanderbilt Report 12/14](https://vanderbiltreport.com/stock-market-outlook-oracle-earnings-ai-debt-december-14-2026/)
