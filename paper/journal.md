@@ -435,3 +435,34 @@
 - Actions: 12/11 종가로 v46 주문이 체결되지 않거나 orders_rejected.json이 생기면 사용자에게 알림.
 
 출처: [Motley Fool 12/10](https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/) · [The Company Chronicle 12/11](https://thecompanychronicle.com/story/before-the-bell-december-11-2026) · [Finviz MU 일정](https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026)
+
+## 2026-12-14 (월) — Day 13
+**어제 성과** (equity.csv 마지막 두 행, 12/11 금 종가)
+- 12/10 $95,615 → 12/11 $97,520 (전 거래일 대비 +1.99%, 누적 -2.48%)
+- 같은 날 지수(logs/universe_daily.csv 종가): SPY +0.25%(705.29), QQQ +1.26%(640.57), SMH +3.27%(427.03)
+- 누적(reports/paper_status.txt): SPY -2.35%, QQQ -1.61%, SMH -7.20%, SPY50+현금50 -1.18% → SPY 대비 -0.13%p, QQQ 대비 -0.87%p, SMH 대비 +4.72%p, SPY50+현금50 대비 -1.30%p. 고점 대비 -2.58%.
+- v46 전환 주문이 12/11 종가로 정상 체결(거부 없음, orders_rejected.json 없음). 반도체 비중을 줄이는 매도가 반도체 반등일(AVGO +8.7%) 종가에 이뤄져 매도가는 유리했음. 12/11 종가 비중(내 계산): SPY 30.0 · QQQ 10.0 · TSM 8.0 · AVGO 8.0 · SMH 6.0 · AMD 5.0 · MU 3.0 · 현금 30.0%.
+- 평균단가 대비: TSM -8.3%, AMD -6.8%, SMH -6.8%, AVGO +11.9%, MU +7.0% → -12% 이하 종목 없음.
+
+**시장 요약** (La Nación/AP 12/11, Vanderbilt Report·TipRanks 12/14)
+1. 12/11(금): S&P 500 +0.3%(7,066), 나스닥 +1.1%, 다우 -0.3%. 반도체 주도 반등, AVGO +8.7%, NVDA +1.4%. 주간으로는 S&P -3.2%, 나스닥 -2.5%, 다우 -3.5%(2주 연속 하락). VIX·10년물·공포탐욕 지수는 오늘 확인 못 함(12/10 10년물 4.92~4.93%).
+2. 12/14 프리: S&P 선물 +0.12%, 나스닥100 -0.22%. 지난주 하락 원인은 AI 인프라 투자 지속성(Nscale 공사 중단), 끈적한 물가, 2027년 2회 추가 인상 점도표.
+3. 이번 주 일정: ORCL 실적 오늘 장 후(부채 약 $1,350억·설비투자 $900~950억·CDS 약 400bp, 'AI 부채' 우려의 중심), PPI 12/15, 소매판매 12/16, MU 실적 12/17, 일본은행 12/18.
+
+**판단: 변경 없음 (새 주문 없음)**
+- v46 목표 비중대로 체결된 지 1거래일. 모든 비중이 규칙 범위 안(반도체 30%, 지수 40%, 현금 30%), -12% 종목 없음, 고점 대비 -2.58%로 -8% 기준과 거리 있음.
+- 이번 주는 ORCL(오늘)·MU(목) 실적이 AI 설비투자 우려의 방향을 정할 이벤트. 실적 전에 비중을 바꿀 근거가 없고, 사전 기준(MU 가이던스·하이퍼스케일러 설비투자 축소)을 실적 확인 뒤 적용.
+- 반대 논리: 지수 40%·반도체 30%면 'AI 부채' 우려가 다시 번질 때 양쪽이 같이 빠짐(QQQ·SPY도 AI 대형주 비중이 큼). 다만 현금 30%가 완충이고, 하루 만에 규칙 전환을 뒤집는 것은 잦은 매매.
+- 우리 모델 참고(근거 아님, 12/11 기준): top20 상위 INTC·NOW·CRM / 교차종목 강세 CRWD·CRM·LRCX·ADBE·MP, 약세 KLAC·NOW·META·MU·AVGO. 등록 후 10거래일 RankIC +5.3, 방향 적중 59.7% — 표본 너무 적음.
+
+**주문**: 없음 (orders_pending.json 빈 상태 유지, 덮어쓴 주문 없음).
+
+**다음 행동 기준**
+- ORCL 실적(오늘 장 후): 설비투자 축소·자금 조달 차질·OpenAI 관련 수주잔고 감소가 나오면 → 반도체 30% 중 5~10%p 축소 검토(TSM·AMD 우선, 현금으로). 설비투자 유지 + 조달 문제 해소면 유지(늘리지 않음).
+- MU 실적(12/17 장 후): 가이던스가 AI 메모리 수요 둔화를 보이면 MU 3% → 0%. 강해도 반도체 30% 상한 때문에 늘리지 않음.
+- 평균단가 대비 -12% 이하 종목(현재 TSM -8.3%가 가장 가까움) → 축소 여부 기록.
+- 고점 대비 -8% 이하($92,095 이하) → 투자 비중 50% 이하로만 주문.
+- 현금 30% 추가 투입(최대 10%p, 비반도체): 1월 인상 확률 50% 미만 또는 S&P가 7,250(12/8 무렵 수준, 확인 필요) 위에서 1주일 유지될 때 검토. 1월 인상 확률 80% 이상 또는 10년물 5.2% 초과 → 보류.
+- NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%).
+
+출처: [La Nación/AP 12/11](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/) · [TipRanks 12/14](https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses) · [Vanderbilt Report 12/14](https://vanderbiltreport.com/stock-market-outlook-oracle-earnings-ai-debt-december-14-2026/)
