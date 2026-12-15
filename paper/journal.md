@@ -466,3 +466,33 @@
 - NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%).
 
 출처: [La Nación/AP 12/11](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/) · [TipRanks 12/14](https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses) · [Vanderbilt Report 12/14](https://vanderbiltreport.com/stock-market-outlook-oracle-earnings-ai-debt-december-14-2026/)
+
+## 2026-12-15 (화) — Day 14
+**어제 성과**: equity.csv에 12/14(월) 행이 아직 없음 — 마지막 두 행은 Day 13과 같음(12/10 $95,615 → 12/11 $97,520, 누적 -2.48%, SPY 대비 -0.13%p, QQQ 대비 -0.87%p, SMH 대비 +4.72%p, SPY50+현금50 대비 -1.30%p, 고점 대비 -2.58%).
+- 원인: GitHub Actions 예약 실행이 12/13 00:19Z 이후 한 번도 돌지 않음(gh api actions/runs 확인). 12/14 종가용 슬롯(12/15 01:23·04:23·08:23 UTC) 3개 모두 미실행 — 이전에도 있던 GitHub 예약 지연·누락으로 보임. 대기 주문이 없어 체결 문제는 없고, 평가 기록만 하루 밀림.
+- 12/14 시장으로 본 방향(공식 평가 아님): S&P -1.15%, SMH -2.85% → 포트폴리오도 하락했을 가능성이 큼. 고점 대비 -8%($92,095)까지는 여유가 있을 것으로 봄(확인은 다음 행 기록 후).
+
+**시장 요약** (Meta Trading Club 12/14 마감, CNBC·TipRanks 12/15, Unusual Whales·CNBC PPI 12/15)
+1. 12/14(월): S&P 500 -1.15%(6,984.58, 7,000 아래), 나스닥 -1.18%, 다우 -1.01%, SMH -2.85%, NVDA -3.07%. VIX 약 24.7(+6%), 10년물 약 4.86%. 내년 추가 인상 우려 지속.
+2. ORCL 2분기(12/14 장 후): 매출 $22.1B(+38%, 예상 $21.3B), 조정 EPS $2.04(예상 $1.89), 클라우드 +80%, RPO $638B(+$115B). 분기 설비투자 약 $30.8B, 회계연도 가이던스 $90~95B 유지. 분기 잉여현금흐름 -$24.4B. 시간외 약 +3%.
+3. 12/15: 11월 PPI 전월비 -0.1%(예상 -0.2%), 전년비 5.7%, 근원 +0.4%(예상보다 높음). 장전 선물 +0.4~0.5%. 공포·탐욕 지수는 확인 못 함. 소매판매 12/16, MU 실적 12/17(장 후).
+
+**판단: 변경 없음 (새 주문 없음)**
+- Day 13 기준 "ORCL이 설비투자 축소·자금 조달 차질·수주잔고 감소 → 반도체 축소 검토": 설비투자 가이던스 유지, RPO 증가, 실적 상회 → 축소 조건 미해당. 다만 잉여현금흐름 -$24B로 '부채로 짓는 AI 인프라' 우려 자체는 해소되지 않음 → 유지하되 늘리지 않음.
+- PPI 근원이 높게 나와 1월 인상 우려를 키울 수 있음 → 현금 30% 추가 투입 조건(1월 인상 확률 50% 미만)과는 반대 방향. 투입 안 함.
+- 12/14 종가 기록이 없어 -12%·-8% 점검을 정확히 못 함. 12/11 종가 기준 TSM -8.3%가 가장 가까움. 기록이 들어오면 다음 판단에서 다시 점검.
+- 반대 논리: VIX 24.7·S&P 7,000 하회로 하락 추세가 이어지면 투자 70%가 무겁다는 시각도 가능. 그래도 고점 대비 -8% 규칙이 그 경우를 다루고, 아직 해당하지 않음.
+- 우리 모델 참고: 12/11 기준 그대로(새 기록 없음).
+
+**주문**: 없음 (orders_pending.json 빈 상태 유지, 덮어쓴 주문 없음).
+
+**다음 행동 기준**
+- Actions: 12/14 행이 오늘 밤 슬롯(12/16 01:23 UTC 등)에도 안 생기면 사용자에게 수동 실행(workflow_dispatch) 요청. 가격 보류가 3일 이상이면 원인 보고.
+- MU 실적(12/17 장 후): AI 메모리 수요 둔화 가이던스 → MU 3% → 0%. 강해도 늘리지 않음.
+- 평균단가 대비 -12% 이하 종목 → 축소 여부 기록(12/14 종가 확인 후 TSM 우선 점검).
+- 고점 대비 -8% 이하($92,095 이하) → 투자 비중 50% 이하로만 주문.
+- 현금 추가 투입(최대 10%p, 비반도체): 1월 인상 확률 50% 미만 또는 SPY가 12/8 종가 724.36 위에서 1주일 유지. 1월 인상 확률 80% 이상 또는 10년물 5.2% 초과 → 보류.
+- NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%).
+- 12/18(금): 주간 성과표.
+
+출처: [Meta Trading Club 12/14](https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/) · [CNBC ORCL](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) · [TipRanks 12/15](https://www.tipranks.com/news/stock-market-today-dec-15-markets-gain-ahead-of-november-ppi-report) · [CNBC PPI](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html) · [Unusual Whales PPI](https://unusualwhales.com/news/november-ppi-falls-less-than-forecast-2026-12-15)
