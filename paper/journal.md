@@ -496,3 +496,37 @@
 - 12/18(금): 주간 성과표.
 
 출처: [Meta Trading Club 12/14](https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/) · [CNBC ORCL](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) · [TipRanks 12/15](https://www.tipranks.com/news/stock-market-today-dec-15-markets-gain-ahead-of-november-ppi-report) · [CNBC PPI](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html) · [Unusual Whales PPI](https://unusualwhales.com/news/november-ppi-falls-less-than-forecast-2026-12-15)
+
+## 2026-12-16 (수) — Day 15
+**어제 성과** (equity.csv 마지막 두 행)
+- 12/14 $96,448 → 12/15 $95,930 (전 거래일 대비 -0.54%, 누적 -4.07%). 12/11 → 12/14는 -1.10%.
+- 12/15 지수(logs/universe_daily.csv 종가): SPY -1.27%(688.57), QQQ -0.83%(626.53), SMH -1.28%(409.58)
+- 누적(reports/paper_status.txt): SPY -4.67%, QQQ -3.76%, SMH -11.00%, SPY50+현금50 -2.33% → SPY 대비 +0.60%p, QQQ 대비 -0.31%p, SMH 대비 +6.93%p, SPY50+현금50 대비 -1.74%p. 고점 대비 -4.17%.
+- 처음으로 SPY보다 앞섬(+0.60%p). 다만 현금 30% 덕이 크고, 현금 반영 기준과의 격차는 -1.30%p → -1.74%p로 벌어짐.
+- Actions: 12/15 22:40Z 수동 실행 이후 12/16 예약 실행 4회 정상. 12/14·12/15 행 모두 기록됨 → Day 14에 적은 지연 문제는 해소.
+- 12/15 종가 비중(내 계산): SPY 29.8 · QQQ 9.9 · AVGO 8.1 · TSM 7.8 · SMH 5.9 · AMD 5.0 · MU 3.0 · 현금 30.5%.
+
+**시장 요약** (The Company Chronicle 12/15 마감·12/16 장전, GuruFocus TSM 12/15, Reuters/Investing.com 소매판매 12/16)
+1. 12/15: S&P 500 -1.30%(6,893), 다우 -1.62%(올해 상승분 반납), 나스닥 -0.87%. 11개 섹터 모두 하락. 뉴욕연은 윌리엄스 "물가가 너무 높다", 추가 긴축 시사 + 근원 PPI +0.4%. NVDA -3.6%(119.22) — 일부 중국향 칩 선적 중단 보도(Reuters). VIX 25.40, 10년물 4.84%.
+2. 12/16 장전: S&P 선물 +0.6%, 나스닥100 +1.0%, 반도체 주도 반등, NVDA 프리 +1.2%. 11월 소매판매 전월비 0.0%(예상 부합).
+3. TSM: 12/15 대만 증시 급락 속 하락. 하락 원인은 고객사(NVDA)의 중국 선적 중단 보도이고, TSM 회사 차원의 조사·제재 보도는 없음(GuruFocus). 11월 매출은 사상 최대(Yahoo 헤드라인). 공포·탐욕 지수는 확인 못 함. MU 실적 내일(12/17) 장 후.
+
+**판단: 변경 없음 (새 주문 없음)**
+- **TSM -12.1%(평균단가 360.96 → 12/15 종가 317.41) — 축소 검토 의무 기록: 축소하지 않음.** 이유: ① 사전 기준의 축소 조건은 'TSM 회사 차원의 연루·제재 확인'인데 미해당 — 이번 하락은 고객사 뉴스와 반도체 전반 약세(SMH도 평균단가 대비 -10.6%) ② 이미 12/11에 10% → 8%로 줄였고 현재 7.8% ③ 11월 매출 사상 최대로 실적 악화 신호 없음. 반대 논리: 가격이 계속 기준선을 넘어 빠지는데 '이유가 좋다'고 버티는 것은 손실을 키우는 흔한 패턴 → 아래 기준으로 상한을 둠.
+- AVGO 8.1%는 가격 상승으로 상한(8%)을 살짝 넘은 것. 규칙은 주문에 적용되고, 0.1%p 조정은 거래비용·잦은 매매 대비 의미 없어 그대로 둠.
+- 현금 추가 투입 조건(1월 인상 확률 50% 미만, SPY 724.36 위) 미충족 — 윌리엄스 발언으로 오히려 반대 방향. 고점 대비 -4.17%로 -8% 규칙과 거리 있음.
+- MU 실적 하루 전이라 반도체 비중 변경은 실적 확인 뒤로.
+- 우리 모델 참고(근거 아님, 12/15 기준): top20 상위 INTC·MRVL·NOW / 교차종목 강세 AAPL·ADBE·CRM·CRWD·AMAT, 약세 NVDA·META·AVGO·MU·ORCL. 등록 후 12거래일 RankIC -0.5, 방향 적중 62.6% — 표본 너무 적음.
+
+**주문**: 없음 (orders_pending.json 빈 상태 유지, 덮어쓴 주문 없음).
+
+**다음 행동 기준**
+- TSM: 평균단가 대비 -18% 이하(종가 약 296 이하) 또는 회사 차원의 조사·제재 확인 → 8% → 4% 축소. 그 사이에서는 매 판단마다 -12% 이하 여부와 이유를 기록.
+- SMH(-10.6%)·AMD(-7.8%)도 -12% 도달 시 같은 방식으로 기록.
+- MU 실적(12/17 장 후): AI 메모리 수요 둔화 가이던스 → MU 3% → 0%. 강해도 늘리지 않음(반도체 30% 상한).
+- 고점 대비 -8% 이하($92,095 이하) → 투자 비중 50% 이하로만 주문.
+- 현금 추가 투입(최대 10%p, 비반도체): 1월 인상 확률 50% 미만 또는 SPY가 724.36 위에서 1주일 유지. 1월 인상 확률 80% 이상 또는 10년물 5.2% 초과 → 보류.
+- NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%). 중국 선적 중단 보도로 조건은 더 멀어짐.
+- 12/18(금): 주간 성과표.
+
+출처: [The Company Chronicle 12/15](https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026) · [The Company Chronicle 12/16](https://thecompanychronicle.com/story/before-the-bell-december-16-2026) · [GuruFocus TSM](https://www.gurufocus.com/news/9257564/tsmc-stocks-fall-121-as-nvidia-china-shipment-report-hits-taiwan-chip-shares) · [Reuters/Investing.com 소매판매](https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182) · [Yahoo TSM 11월 매출](https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-posted-record-141548072.html)
