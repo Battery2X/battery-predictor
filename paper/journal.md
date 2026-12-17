@@ -530,3 +530,37 @@
 - 12/18(금): 주간 성과표.
 
 출처: [The Company Chronicle 12/15](https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026) · [The Company Chronicle 12/16](https://thecompanychronicle.com/story/before-the-bell-december-16-2026) · [GuruFocus TSM](https://www.gurufocus.com/news/9257564/tsmc-stocks-fall-121-as-nvidia-china-shipment-report-hits-taiwan-chip-shares) · [Reuters/Investing.com 소매판매](https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182) · [Yahoo TSM 11월 매출](https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-posted-record-141548072.html)
+
+## 2026-12-17 (목) — Day 16
+**어제 성과** (equity.csv 마지막 두 행)
+- 12/15 $95,930 → 12/16 $98,036 (전 거래일 대비 +2.19%, 누적 -1.96%)
+- 12/16 지수(logs/universe_daily.csv 종가): SPY +1.10%(696.15), QQQ +1.98%(638.94), SMH +5.54%(432.29)
+- 누적(reports/paper_status.txt): SPY -3.62%, QQQ -1.86%, SMH -6.06%, SPY50+현금50 -1.81% → SPY 대비 +1.65%p, QQQ 대비 -0.10%p, SMH 대비 +4.10%p, SPY50+현금50 대비 -0.15%p. 고점 대비 -2.07%.
+- 보유 종목 하루 등락(같은 출처): AMD +9.3%(454.45), MU +7.9%(801.79), SMH +5.5%, TSM +5.0%(333.40), AVGO +3.1%(360.68). 평균단가 대비: TSM -7.6%(어제 -12.1%에서 회복), SMH -5.6%, AMD +0.8%, MU +13.4%, AVGO +15.1% → -12% 이하 종목 없음.
+- 12/16 종가 비중(내 계산): SPY 29.5 · QQQ 9.9 · AVGO 8.2 · TSM 8.0 · SMH 6.0 · AMD 5.4 · MU 3.2 · 현금 29.8%. 반도체 묶음 약 30.8%(가격 상승분, 상한은 주문에 적용).
+- Actions 정상, 대기 주문 없었음.
+
+**시장 요약** (The Company Chronicle 12/16 마감, Eurasia Business News 12/17 장전)
+1. 12/16: S&P 500 +1.17%(6,974), 나스닥 +1.48%, 다우 +0.43%, 필라델피아 반도체 +5.99%. VIX 23.77(25.40에서 하락), 10년물 4.90%(+6bp). 11월 소매판매 보합(주유소 제외 +0.5%). 반도체 반등 재료: 애플-마이크론 약 $8.5B 버지니아 메모리 생산 약정(생산은 2028년), 중국 측 '미국이 대중 칩 수출 확대 의향' 발표(중국 측 발표, 구체 품목 없음).
+2. 12/17 장전: 나스닥100 선물 +1.9%, S&P +1.25%, NVDA 프리 약 +5%. ECB 25bp 인상 예상(2.50→2.75%), 영란은행 4.0% 동결(5-4, 4명 인상 주장), 일본은행 12/18 인상 예상. 연준은 1월 26~27일 추가 인상 쪽으로 기운 시장. 공포·탐욕 지수는 확인 못 함.
+3. MU 1분기 실적 오늘 장 후: 컨센서스 조정 EPS $38.38, 매출 $62.16B.
+
+**판단: 변경 없음 (새 주문 없음)**
+- MU 실적 당일. 오늘 주문하면 실적 발표 전 종가(오늘 16:00)로 체결되므로, 실적을 보고 판단한다는 Day 15 기준대로 오늘은 바꾸지 않음.
+- 이틀 반등으로 반도체 묶음이 약 30.8%로 상한을 살짝 넘었지만 가격 변동분이고, 1%p 미만 조정은 잦은 매매 대비 의미가 작음. 다음 주문 때 30%로 맞춤.
+- 현금 추가 투입 조건 미충족: SPY 696.15 < 724.36, 1월 인상 쪽으로 기운 시장 + 주요국 동시 인상 흐름.
+- 반대 논리: 반도체가 이틀 +11%대 반등해 '고점에서 줄일 기회'라는 시각도 가능. 하지만 가격 반등만으로 줄이는 것은 사전 기준에 없고, 실적 직전 비중 변경은 근거가 약함.
+- 우리 모델 참고(근거 아님, 12/16 기준): top20 상위 MP·MRVL·NOW / 교차종목 강세 ORCL·NOW·MSFT·CRWD·QCOM, 약세 LRCX·NVDA·TER·MP·AMD. 등록 후 13거래일 RankIC -2.4, 방향 적중 63.9% — 표본 너무 적음.
+
+**주문**: 없음 (orders_pending.json 빈 상태 유지, 덮어쓴 주문 없음).
+
+**다음 행동 기준**
+- MU 실적(오늘 장 후): 다음 분기 가이던스가 AI 메모리 수요 둔화를 보이면(매출 가이던스가 컨센서스 미달 + 회사가 수요 둔화 언급) → MU 3% → 0%. 강하면 유지(반도체 30% 상한 때문에 늘리지 않음). 내일 판단에서 반도체 묶음 30% 초과분도 함께 정리.
+- TSM: 평균단가 대비 -18% 이하(종가 약 296 이하) 또는 회사 차원의 조사·제재 확인 → 8% → 4%.
+- 평균단가 대비 -12% 이하 종목 → 축소 여부 기록.
+- 고점 대비 -8% 이하($92,095 이하) → 투자 비중 50% 이하로만 주문.
+- 현금 추가 투입(최대 10%p, 비반도체): 1월 인상 확률 50% 미만 또는 SPY가 724.36 위에서 1주일 유지. 1월 인상 확률 80% 이상 또는 10년물 5.2% 초과 → 보류.
+- NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%).
+- 12/18(금): 주간 성과표.
+
+출처: [The Company Chronicle 12/16](https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026) · [Eurasia Business News 12/17](https://eurasiabusinessnews.com/2026/12/17/stock-market-futures-today-december-17-nasdaq-100-jumps-nearly-2-ahead-of-micron-earnings-and-ecb-decision/)
