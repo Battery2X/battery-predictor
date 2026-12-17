@@ -1,108 +1,108 @@
 {
 "holdings": {
 "SOXX": {
-"asof": "2026-12-10",
+"asof": "2026-12-18",
 "source": "alphavantage",
 "holdings": [
 {
 "symbol": "AMD",
-"weight": 0.0918
+"weight": 0.0932
 },
 {
 "symbol": "AVGO",
-"weight": 0.086
+"weight": 0.0857
 },
 {
 "symbol": "MU",
-"weight": 0.0711
-},
-{
-"symbol": "NVDA",
-"weight": 0.066
+"weight": 0.0724
 },
 {
 "symbol": "INTC",
-"weight": 0.0651
+"weight": 0.0636
+},
+{
+"symbol": "NVDA",
+"weight": 0.0607
 },
 {
 "symbol": "TXN",
-"weight": 0.0527
+"weight": 0.0538
 },
 {
 "symbol": "ADI",
-"weight": 0.0475
+"weight": 0.0479
 },
 {
 "symbol": "QCOM",
-"weight": 0.0466
+"weight": 0.0468
 },
 {
 "symbol": "NXPI",
-"weight": 0.0435
+"weight": 0.0448
 },
 {
 "symbol": "MPWR",
-"weight": 0.0435
+"weight": 0.0438
 },
 {
 "symbol": "KLAC",
-"weight": 0.0405
-},
-{
-"symbol": "AMAT",
-"weight": 0.0351
+"weight": 0.0409
 },
 {
 "symbol": "MRVL",
-"weight": 0.0338
+"weight": 0.0355
 },
 {
-"symbol": "TSM",
-"weight": 0.0325
+"symbol": "AMAT",
+"weight": 0.0348
 },
 {
 "symbol": "LRCX",
-"weight": 0.032
+"weight": 0.0323
+},
+{
+"symbol": "TSM",
+"weight": 0.0321
 },
 {
 "symbol": "SKHY",
-"weight": 0.029
+"weight": 0.0297
 },
 {
 "symbol": "TER",
-"weight": 0.0249
+"weight": 0.0244
 },
 {
 "symbol": "MCHP",
-"weight": 0.0221
+"weight": 0.0228
 },
 {
 "symbol": "ALAB",
-"weight": 0.0207
+"weight": 0.0188
 },
 {
 "symbol": "ON",
-"weight": 0.018
+"weight": 0.0175
 },
 {
 "symbol": "ENTG",
-"weight": 0.0152
+"weight": 0.0164
 },
 {
 "symbol": "ASML",
-"weight": 0.014
+"weight": 0.0154
 },
 {
 "symbol": "CRDO",
-"weight": 0.0127
+"weight": 0.0114
 },
 {
 "symbol": "MTSI",
-"weight": 0.0109
+"weight": 0.0111
 },
 {
 "symbol": "CBRS",
-"weight": 0.0107
+"weight": 0.0098
 },
 {
 "symbol": "ASX",
@@ -114,121 +114,121 @@
 },
 {
 "symbol": "STM",
-"weight": 0.0044
+"weight": 0.0046
 },
 {
 "symbol": "ARM",
-"weight": 0.004
+"weight": 0.0038
 }
 ]
 },
 "QQQ": {
-"asof": "2026-12-10",
+"asof": "2026-12-18",
 "source": "alphavantage",
 "holdings": [
 {
 "symbol": "AAPL",
-"weight": 0.0863
-},
-{
-"symbol": "NVDA",
-"weight": 0.0616
+"weight": 0.0883
 },
 {
 "symbol": "MSFT",
-"weight": 0.0596
+"weight": 0.0581
+},
+{
+"symbol": "NVDA",
+"weight": 0.0536
 },
 {
 "symbol": "AMZN",
-"weight": 0.0477
+"weight": 0.0478
 },
 {
 "symbol": "MU",
-"weight": 0.0378
-},
-{
-"symbol": "TSLA",
-"weight": 0.0376
-},
-{
-"symbol": "AMD",
-"weight": 0.0348
+"weight": 0.0392
 },
 {
 "symbol": "META",
+"weight": 0.0342
+},
+{
+"symbol": "AMD",
+"weight": 0.0326
+},
+{
+"symbol": "TSLA",
 "weight": 0.0324
 },
 {
-"symbol": "GOOGL",
-"weight": 0.0288
-},
-{
 "symbol": "WMT",
-"weight": 0.0287
+"weight": 0.0297
 },
 {
 "symbol": "SPCX",
-"weight": 0.0279
+"weight": 0.0292
+},
+{
+"symbol": "GOOGL",
+"weight": 0.0283
 },
 {
 "symbol": "AVGO",
-"weight": 0.0273
+"weight": 0.0272
 },
 {
 "symbol": "GOOG",
-"weight": 0.0269
+"weight": 0.0263
 },
 {
 "symbol": "COST",
-"weight": 0.0225
-},
-{
-"symbol": "PLTR",
-"weight": 0.0197
+"weight": 0.0231
 },
 {
 "symbol": "CSCO",
-"weight": 0.0186
+"weight": 0.0224
+},
+{
+"symbol": "PLTR",
+"weight": 0.0204
 },
 {
 "symbol": "PANW",
-"weight": 0.0153
+"weight": 0.0175
 },
 {
 "symbol": "INTC",
-"weight": 0.0148
-},
-{
-"symbol": "AMAT",
-"weight": 0.0122
+"weight": 0.0137
 },
 {
 "symbol": "AMGN",
-"weight": 0.0121
+"weight": 0.0125
+},
+{
+"symbol": "NFLX",
+"weight": 0.0122
 },
 {
 "symbol": "TXN",
 "weight": 0.0121
 },
 {
-"symbol": "NFLX",
-"weight": 0.0117
-},
-{
-"symbol": "LRCX",
-"weight": 0.0116
-},
-{
 "symbol": "CRWD",
-"weight": 0.0114
+"weight": 0.0118
+},
+{
+"symbol": "AMAT",
+"weight": 0.0115
 },
 {
 "symbol": "LIN",
-"weight": 0.0112
+"weight": 0.0115
+},
+{
+"symbol": "LRCX",
+"weight": 0.0109
 },
 {
 "symbol": "GILD",
-"weight": 0.01
+"weight": 0.0103
 },
 {
 "symbol": "PEP",
@@ -236,47 +236,47 @@
 },
 {
 "symbol": "KLAC",
-"weight": 0.0089
-},
-{
-"symbol": "TMUS",
 "weight": 0.0087
 },
 {
-"symbol": "QCOM",
-"weight": 0.0081
+"symbol": "SHOP",
+"weight": 0.0086
 },
 {
-"symbol": "SHOP",
-"weight": 0.008
+"symbol": "TMUS",
+"weight": 0.0085
+},
+{
+"symbol": "QCOM",
+"weight": 0.0078
 },
 {
 "symbol": "ADI",
-"weight": 0.0079
+"weight": 0.0078
 },
 {
 "symbol": "ISRG",
-"weight": 0.0069
-},
-{
-"symbol": "VRTX",
-"weight": 0.0064
-},
-{
-"symbol": "MRVL",
-"weight": 0.0063
-},
-{
-"symbol": "STX",
-"weight": 0.0061
+"weight": 0.0068
 },
 {
 "symbol": "APP",
-"weight": 0.006
+"weight": 0.0065
+},
+{
+"symbol": "VRTX",
+"weight": 0.0065
+},
+{
+"symbol": "FTNT",
+"weight": 0.0062
+},
+{
+"symbol": "MRVL",
+"weight": 0.0062
 },
 {
 "symbol": "ADP",
-"weight": 0.0059
+"weight": 0.0062
 },
 {
 "symbol": "SBUX",
@@ -287,20 +287,24 @@
 "weight": 0.0057
 },
 {
-"symbol": "WDC",
-"weight": 0.0054
+"symbol": "BKNG",
+"weight": 0.0056
 },
 {
-"symbol": "BKNG",
-"weight": 0.0053
+"symbol": "STX",
+"weight": 0.0056
 },
 {
 "symbol": "MAR",
+"weight": 0.0054
+},
+{
+"symbol": "WDC",
 "weight": 0.0052
 },
 {
-"symbol": "FTNT",
-"weight": 0.005
+"symbol": "REGN",
+"weight": 0.0051
 },
 {
 "symbol": "SNDK",
@@ -311,67 +315,59 @@
 "weight": 0.0047
 },
 {
-"symbol": "REGN",
-"weight": 0.0047
+"symbol": "CMCSA",
+"weight": 0.0046
 },
 {
 "symbol": "CSX",
-"weight": 0.0045
-},
-{
-"symbol": "CEG",
-"weight": 0.0043
-},
-{
-"symbol": "CMCSA",
-"weight": 0.0042
+"weight": 0.0044
 },
 {
 "symbol": "CTAS",
-"weight": 0.0042
+"weight": 0.0043
 },
 {
-"symbol": "ADBE",
+"symbol": "SNPS",
 "weight": 0.0041
 },
 {
 "symbol": "MNST",
-"weight": 0.004
+"weight": 0.0041
 },
 {
 "symbol": "MDLZ",
+"weight": 0.0041
+},
+{
+"symbol": "ADBE",
 "weight": 0.004
 },
 {
 "symbol": "CDNS",
-"weight": 0.0039
+"weight": 0.004
 },
 {
-"symbol": "SNPS",
-"weight": 0.0038
+"symbol": "CEG",
+"weight": 0.004
 },
 {
 "symbol": "ABNB",
-"weight": 0.0036
-},
-{
-"symbol": "MELI",
-"weight": 0.0036
-},
-{
-"symbol": "ORLY",
-"weight": 0.0035
+"weight": 0.0038
 },
 {
 "symbol": "INTU",
-"weight": 0.0035
+"weight": 0.0037
+},
+{
+"symbol": "ORLY",
+"weight": 0.0036
 },
 {
 "symbol": "HON",
 "weight": 0.0035
 },
 {
-"symbol": "ARM",
+"symbol": "MELI",
 "weight": 0.0035
 },
 {
@@ -383,11 +379,11 @@
 "weight": 0.0033
 },
 {
-"symbol": "MPWR",
-"weight": 0.0031
+"symbol": "ARM",
+"weight": 0.0032
 },
 {
-"symbol": "ROST",
+"symbol": "MPWR",
 "weight": 0.0031
 },
 {
@@ -395,43 +391,47 @@
 "weight": 0.0031
 },
 {
+"symbol": "ROST",
+"weight": 0.003
+},
+{
+"symbol": "FAST",
+"weight": 0.0029
+},
+{
+"symbol": "PDD",
+"weight": 0.0029
+},
+{
 "symbol": "DDOG",
 "weight": 0.0029
 },
 {
-"symbol": "FAST",
+"symbol": "PCAR",
 "weight": 0.0028
 },
 {
-"symbol": "PDD",
-"weight": 0.0027
-},
-{
-"symbol": "PCAR",
-"weight": 0.0027
-},
-{
 "symbol": "IDXX",
-"weight": 0.0026
+"weight": 0.0027
+},
+{
+"symbol": "CCEP",
+"weight": 0.0025
 },
 {
 "symbol": "HONA",
 "weight": 0.0025
 },
 {
-"symbol": "LITE",
+"symbol": "FANG",
 "weight": 0.0025
 },
 {
-"symbol": "CCEP",
-"weight": 0.0024
-},
-{
-"symbol": "FANG",
-"weight": 0.0024
-},
-{
 "symbol": "ADSK",
+"weight": 0.0024
+},
+{
+"symbol": "LITE",
 "weight": 0.0024
 },
 {
@@ -443,19 +443,19 @@
 "weight": 0.0023
 },
 {
-"symbol": "BKR",
+"symbol": "ROP",
 "weight": 0.0023
 },
 {
-"symbol": "KDP",
-"weight": 0.0022
+"symbol": "BKR",
+"weight": 0.0023
 },
 {
 "symbol": "EXC",
 "weight": 0.0022
 },
 {
-"symbol": "ROP",
+"symbol": "KDP",
 "weight": 0.0022
 },
 {
@@ -464,58 +464,54 @@
 },
 {
 "symbol": "PAYX",
-"weight": 0.0019
+"weight": 0.002
 },
 {
 "symbol": "TRI",
-"weight": 0.0019
+"weight": 0.002
 },
 {
-"symbol": "TER",
-"weight": 0.0018
+"symbol": "RKLB",
+"weight": 0.0017
 },
 {
 "symbol": "ODFL",
-"weight": 0.0018
+"weight": 0.0017
 },
 {
 "symbol": "GEHC",
-"weight": 0.0018
+"weight": 0.0017
 },
 {
-"symbol": "ALAB",
-"weight": 0.0017
+"symbol": "TER",
+"weight": 0.0016
 },
 {
 "symbol": "WDAY",
 "weight": 0.0016
 },
 {
-"symbol": "RKLB",
-"weight": 0.0016
-},
-{
 "symbol": "MCHP",
-"weight": 0.0016
-},
-{
-"symbol": "DXCM",
 "weight": 0.0015
 },
 {
-"symbol": "MSTR",
+"symbol": "ALAB",
+"weight": 0.0015
+},
+{
+"symbol": "AXON",
+"weight": 0.0015
+},
+{
+"symbol": "DXCM",
 "weight": 0.0014
 },
 {
 "symbol": "CPRT",
-"weight": 0.0013
+"weight": 0.0014
 },
 {
-"symbol": "AXON",
-"weight": 0.0013
-},
-{
-"symbol": "CRWV",
+"symbol": "ALNY",
 "weight": 0.0011
 },
 {
@@ -523,225 +519,225 @@
 "weight": 0.0011
 },
 {
-"symbol": "ALNY",
+"symbol": "MSTR",
+"weight": 0.0011
+},
+{
+"symbol": "CRWV",
 "weight": 0.001
 }
 ]
 },
 "SPY": {
-"asof": "2026-12-10",
+"asof": "2026-12-18",
 "source": "alphavantage",
 "holdings": [
 {
 "symbol": "AAPL",
-"weight": 0.0802
-},
-{
-"symbol": "NVDA",
-"weight": 0.0593
+"weight": 0.0825
 },
 {
 "symbol": "MSFT",
-"weight": 0.0552
+"weight": 0.0565
+},
+{
+"symbol": "NVDA",
+"weight": 0.0502
 },
 {
 "symbol": "AMZN",
-"weight": 0.0403
+"weight": 0.0406
 },
 {
 "symbol": "GOOGL",
-"weight": 0.0275
+"weight": 0.0267
 },
 {
 "symbol": "AVGO",
-"weight": 0.0255
+"weight": 0.0237
 },
 {
 "symbol": "META",
-"weight": 0.0224
+"weight": 0.0233
 },
 {
 "symbol": "GOOG",
-"weight": 0.0221
-},
-{
-"symbol": "TSLA",
-"weight": 0.0187
+"weight": 0.0213
 },
 {
 "symbol": "LLY",
-"weight": 0.0172
+"weight": 0.0182
 },
 {
 "symbol": "BRK-B",
-"weight": 0.0167
+"weight": 0.0172
+},
+{
+"symbol": "TSLA",
+"weight": 0.0164
 },
 {
 "symbol": "JPM",
-"weight": 0.0135
+"weight": 0.0132
 },
 {
 "symbol": "MU",
-"weight": 0.0129
-},
-{
-"symbol": "AMD",
-"weight": 0.0118
+"weight": 0.012
 },
 {
 "symbol": "V",
-"weight": 0.0113
+"weight": 0.0119
+},
+{
+"symbol": "AMD",
+"weight": 0.0109
 },
 {
 "symbol": "XOM",
-"weight": 0.0104
+"weight": 0.0107
 },
 {
 "symbol": "JNJ",
-"weight": 0.01
+"weight": 0.0103
 },
 {
 "symbol": "WMT",
-"weight": 0.0089
+"weight": 0.009
 },
 {
 "symbol": "MA",
-"weight": 0.0084
+"weight": 0.0087
 },
 {
 "symbol": "ABBV",
-"weight": 0.0079
+"weight": 0.0082
 },
 {
 "symbol": "COST",
-"weight": 0.0075
-},
-{
-"symbol": "CVX",
-"weight": 0.0066
-},
-{
-"symbol": "PLTR",
-"weight": 0.0065
+"weight": 0.0077
 },
 {
 "symbol": "CSCO",
-"weight": 0.0063
+"weight": 0.0074
+},
+{
+"symbol": "PLTR",
+"weight": 0.0068
+},
+{
+"symbol": "CVX",
+"weight": 0.0067
 },
 {
 "symbol": "PG",
-"weight": 0.0063
+"weight": 0.0066
+},
+{
+"symbol": "PANW",
+"weight": 0.0061
 },
 {
 "symbol": "KO",
-"weight": 0.0057
+"weight": 0.006
 },
 {
-"symbol": "GE",
-"weight": 0.0055
+"symbol": "MRK",
+"weight": 0.0057
 },
 {
 "symbol": "HD",
 "weight": 0.0055
 },
 {
-"symbol": "MRK",
-"weight": 0.0054
-},
-{
-"symbol": "PANW",
-"weight": 0.0051
-},
-{
-"symbol": "BAC",
-"weight": 0.005
-},
-{
-"symbol": "INTC",
-"weight": 0.0049
+"symbol": "GE",
+"weight": 0.0055
 },
 {
 "symbol": "UNH",
-"weight": 0.0049
+"weight": 0.0052
+},
+{
+"symbol": "BAC",
+"weight": 0.0048
 },
 {
 "symbol": "PM",
-"weight": 0.0044
-},
-{
-"symbol": "AMAT",
-"weight": 0.0043
-},
-{
-"symbol": "TXN",
-"weight": 0.0042
+"weight": 0.0047
 },
 {
 "symbol": "RTX",
+"weight": 0.0044
+},
+{
+"symbol": "INTC",
+"weight": 0.0044
+},
+{
+"symbol": "IBM",
+"weight": 0.0043
+},
+{
+"symbol": "AMGN",
+"weight": 0.0042
+},
+{
+"symbol": "TMO",
+"weight": 0.0042
+},
+{
+"symbol": "CRWD",
 "weight": 0.0042
 },
 {
 "symbol": "CAT",
-"weight": 0.0042
+"weight": 0.0041
 },
 {
-"symbol": "LRCX",
-"weight": 0.0041
+"symbol": "TXN",
+"weight": 0.004
+},
+{
+"symbol": "AMAT",
+"weight": 0.004
 },
 {
 "symbol": "NFLX",
 "weight": 0.004
 },
 {
-"symbol": "AMGN",
-"weight": 0.004
-},
-{
-"symbol": "TMO",
-"weight": 0.0039
-},
-{
-"symbol": "GS",
-"weight": 0.0039
-},
-{
 "symbol": "WFC",
-"weight": 0.0039
+"weight": 0.0038
+},
+{
+"symbol": "LRCX",
+"weight": 0.0038
 },
 {
 "symbol": "LIN",
 "weight": 0.0038
 },
 {
-"symbol": "CRWD",
+"symbol": "DIS",
 "weight": 0.0037
 },
 {
-"symbol": "IBM",
-"weight": 0.0036
-},
-{
-"symbol": "DIS",
-"weight": 0.0035
+"symbol": "GS",
+"weight": 0.0037
 },
 {
 "symbol": "GILD",
 "weight": 0.0034
 },
 {
-"symbol": "ORCL",
-"weight": 0.0034
+"symbol": "VZ",
+"weight": 0.0033
 },
 {
 "symbol": "MS",
-"weight": 0.0033
+"weight": 0.0032
 },
 {
-"symbol": "GEV",
-"weight": 0.0033
-},
-{
-"symbol": "APH",
+"symbol": "MCD",
 "weight": 0.0032
 },
 {
@@ -749,27 +745,35 @@
 "weight": 0.0032
 },
 {
-"symbol": "KLAC",
+"symbol": "GEV",
 "weight": 0.0031
-},
-{
-"symbol": "C",
-"weight": 0.0031
-},
-{
-"symbol": "VZ",
-"weight": 0.003
-},
-{
-"symbol": "MCD",
-"weight": 0.003
 },
 {
 "symbol": "PEP",
 "weight": 0.003
 },
 {
-"symbol": "QCOM",
+"symbol": "C",
+"weight": 0.003
+},
+{
+"symbol": "ABT",
+"weight": 0.003
+},
+{
+"symbol": "APH",
+"weight": 0.003
+},
+{
+"symbol": "ORCL",
+"weight": 0.003
+},
+{
+"symbol": "WELL",
+"weight": 0.0029
+},
+{
+"symbol": "KLAC",
 "weight": 0.0029
 },
 {
@@ -777,27 +781,19 @@
 "weight": 0.0028
 },
 {
-"symbol": "ADI",
-"weight": 0.0028
-},
-{
 "symbol": "NEE",
 "weight": 0.0028
 },
 {
-"symbol": "ABT",
-"weight": 0.0028
-},
-{
-"symbol": "WELL",
+"symbol": "QCOM",
 "weight": 0.0027
 },
 {
-"symbol": "AXP",
+"symbol": "COP",
 "weight": 0.0026
 },
 {
-"symbol": "COP",
+"symbol": "AXP",
 "weight": 0.0026
 },
 {
@@ -809,15 +805,35 @@
 "weight": 0.0026
 },
 {
-"symbol": "CRM",
+"symbol": "PFE",
+"weight": 0.0026
+},
+{
+"symbol": "ADI",
+"weight": 0.0026
+},
+{
+"symbol": "T",
 "weight": 0.0025
 },
 {
-"symbol": "PFE",
+"symbol": "ACN",
 "weight": 0.0025
+},
+{
+"symbol": "ISRG",
+"weight": 0.0024
 },
 {
 "symbol": "SCHW",
+"weight": 0.0024
+},
+{
+"symbol": "CRM",
+"weight": 0.0024
+},
+{
+"symbol": "DHR",
 "weight": 0.0024
 },
 {
@@ -825,35 +841,19 @@
 "weight": 0.0024
 },
 {
-"symbol": "T",
-"weight": 0.0024
-},
-{
-"symbol": "ISRG",
+"symbol": "SPGI",
 "weight": 0.0023
 },
 {
-"symbol": "SPGI",
+"symbol": "VRTX",
 "weight": 0.0022
-},
-{
-"symbol": "DHR",
-"weight": 0.0022
-},
-{
-"symbol": "ACN",
-"weight": 0.0022
-},
-{
-"symbol": "ETN",
-"weight": 0.0021
-},
-{
-"symbol": "STX",
-"weight": 0.0021
 },
 {
 "symbol": "MRVL",
+"weight": 0.0021
+},
+{
+"symbol": "MO",
 "weight": 0.0021
 },
 {
@@ -865,14 +865,6 @@
 "weight": 0.0021
 },
 {
-"symbol": "VRTX",
-"weight": 0.0021
-},
-{
-"symbol": "UBER",
-"weight": 0.0021
-},
-{
 "symbol": "LOW",
 "weight": 0.0021
 },
@@ -881,7 +873,11 @@
 "weight": 0.0021
 },
 {
-"symbol": "MO",
+"symbol": "LMT",
+"weight": 0.002
+},
+{
+"symbol": "MCK",
 "weight": 0.002
 },
 {
@@ -889,23 +885,31 @@
 "weight": 0.002
 },
 {
+"symbol": "UBER",
+"weight": 0.002
+},
+{
 "symbol": "SBUX",
 "weight": 0.002
 },
 {
-"symbol": "LMT",
-"weight": 0.0019
-},
-{
-"symbol": "PLD",
-"weight": 0.0019
-},
-{
 "symbol": "ADP",
+"weight": 0.002
+},
+{
+"symbol": "ETN",
+"weight": 0.002
+},
+{
+"symbol": "STX",
 "weight": 0.0019
 },
 {
-"symbol": "MCK",
+"symbol": "APP",
+"weight": 0.0019
+},
+{
+"symbol": "NEM",
 "weight": 0.0019
 },
 {
@@ -913,23 +917,19 @@
 "weight": 0.0019
 },
 {
-"symbol": "WDC",
+"symbol": "CME",
 "weight": 0.0019
 },
 {
-"symbol": "BKNG",
+"symbol": "PLD",
+"weight": 0.0019
+},
+{
+"symbol": "SO",
 "weight": 0.0018
 },
 {
-"symbol": "APP",
-"weight": 0.0018
-},
-{
-"symbol": "CME",
-"weight": 0.0018
-},
-{
-"symbol": "COF",
+"symbol": "FTNT",
 "weight": 0.0018
 },
 {
@@ -937,11 +937,27 @@
 "weight": 0.0018
 },
 {
+"symbol": "BKNG",
+"weight": 0.0018
+},
+{
+"symbol": "REGN",
+"weight": 0.0017
+},
+{
 "symbol": "SYK",
 "weight": 0.0017
 },
 {
-"symbol": "SNDK",
+"symbol": "CVS",
+"weight": 0.0017
+},
+{
+"symbol": "COF",
+"weight": 0.0017
+},
+{
+"symbol": "WDC",
 "weight": 0.0017
 },
 {
@@ -949,19 +965,15 @@
 "weight": 0.0017
 },
 {
-"symbol": "MPC",
+"symbol": "SNDK",
 "weight": 0.0017
 },
 {
-"symbol": "NEM",
-"weight": 0.0017
+"symbol": "VLO",
+"weight": 0.0016
 },
 {
-"symbol": "SO",
-"weight": 0.0017
-},
-{
-"symbol": "DUK",
+"symbol": "BNY",
 "weight": 0.0016
 },
 {
@@ -969,7 +981,7 @@
 "weight": 0.0016
 },
 {
-"symbol": "BNY",
+"symbol": "MMM",
 "weight": 0.0016
 },
 {
@@ -981,11 +993,7 @@
 "weight": 0.0016
 },
 {
-"symbol": "CVS",
-"weight": 0.0016
-},
-{
-"symbol": "VLO",
+"symbol": "DUK",
 "weight": 0.0016
 },
 {
@@ -993,23 +1001,23 @@
 "weight": 0.0016
 },
 {
-"symbol": "NOW",
-"weight": 0.0015
+"symbol": "MPC",
+"weight": 0.0016
 },
 {
 "symbol": "CSX",
 "weight": 0.0015
 },
 {
-"symbol": "EMR",
+"symbol": "CMCSA",
 "weight": 0.0015
 },
 {
-"symbol": "PWR",
+"symbol": "MRNA",
 "weight": 0.0015
 },
 {
-"symbol": "REGN",
+"symbol": "HWM",
 "weight": 0.0015
 },
 {
@@ -1017,19 +1025,55 @@
 "weight": 0.0015
 },
 {
-"symbol": "GLW",
+"symbol": "MSI",
 "weight": 0.0015
 },
 {
-"symbol": "MMM",
+"symbol": "MAR",
 "weight": 0.0015
+},
+{
+"symbol": "PWR",
+"weight": 0.0015
+},
+{
+"symbol": "AMT",
+"weight": 0.0014
+},
+{
+"symbol": "WM",
+"weight": 0.0014
+},
+{
+"symbol": "NOW",
+"weight": 0.0014
+},
+{
+"symbol": "WMB",
+"weight": 0.0014
+},
+{
+"symbol": "BX",
+"weight": 0.0014
+},
+{
+"symbol": "GLW",
+"weight": 0.0014
+},
+{
+"symbol": "CDNS",
+"weight": 0.0014
 },
 {
 "symbol": "UPS",
 "weight": 0.0014
 },
 {
-"symbol": "WM",
+"symbol": "EMR",
+"weight": 0.0014
+},
+{
+"symbol": "MDLZ",
 "weight": 0.0014
 },
 {
@@ -1041,68 +1085,12 @@
 "weight": 0.0014
 },
 {
-"symbol": "BX",
-"weight": 0.0014
-},
-{
-"symbol": "JCI",
-"weight": 0.0014
-},
-{
-"symbol": "FTNT",
-"weight": 0.0014
-},
-{
-"symbol": "MAR",
-"weight": 0.0014
-},
-{
-"symbol": "MSI",
-"weight": 0.0014
-},
-{
-"symbol": "CMCSA",
-"weight": 0.0014
-},
-{
-"symbol": "PNC",
-"weight": 0.0014
-},
-{
-"symbol": "WMB",
-"weight": 0.0014
-},
-{
 "symbol": "ADBE",
 "weight": 0.0014
 },
 {
-"symbol": "MRNA",
-"weight": 0.0014
-},
-{
-"symbol": "HWM",
-"weight": 0.0014
-},
-{
-"symbol": "CEG",
-"weight": 0.0013
-},
-{
-"symbol": "SNPS",
-"weight": 0.0013
-},
-{
-"symbol": "HLT",
-"weight": 0.0013
-},
-{
-"symbol": "AMT",
-"weight": 0.0013
-},
-{
 "symbol": "TRV",
-"weight": 0.0013
+"weight": 0.0014
 },
 {
 "symbol": "ELV",
@@ -1113,19 +1101,35 @@
 "weight": 0.0013
 },
 {
+"symbol": "HLT",
+"weight": 0.0013
+},
+{
+"symbol": "JCI",
+"weight": 0.0013
+},
+{
+"symbol": "CL",
+"weight": 0.0013
+},
+{
+"symbol": "CEG",
+"weight": 0.0013
+},
+{
+"symbol": "PNC",
+"weight": 0.0013
+},
+{
+"symbol": "TGT",
+"weight": 0.0013
+},
+{
+"symbol": "SNPS",
+"weight": 0.0013
+},
+{
 "symbol": "RCL",
-"weight": 0.0013
-},
-{
-"symbol": "TMUS",
-"weight": 0.0013
-},
-{
-"symbol": "CDNS",
-"weight": 0.0013
-},
-{
-"symbol": "MDLZ",
 "weight": 0.0013
 },
 {
@@ -1133,27 +1137,11 @@
 "weight": 0.0013
 },
 {
-"symbol": "VRT",
-"weight": 0.0012
+"symbol": "TMUS",
+"weight": 0.0013
 },
 {
-"symbol": "ABNB",
-"weight": 0.0012
-},
-{
-"symbol": "INTU",
-"weight": 0.0012
-},
-{
-"symbol": "NOC",
-"weight": 0.0012
-},
-{
-"symbol": "FCX",
-"weight": 0.0012
-},
-{
-"symbol": "ECL",
+"symbol": "AJG",
 "weight": 0.0012
 },
 {
@@ -1161,27 +1149,11 @@
 "weight": 0.0012
 },
 {
-"symbol": "GM",
+"symbol": "SPG",
 "weight": 0.0012
 },
 {
-"symbol": "ITW",
-"weight": 0.0012
-},
-{
-"symbol": "TGT",
-"weight": 0.0012
-},
-{
-"symbol": "ORLY",
-"weight": 0.0012
-},
-{
-"symbol": "NSC",
-"weight": 0.0012
-},
-{
-"symbol": "SLB",
+"symbol": "ABNB",
 "weight": 0.0012
 },
 {
@@ -1189,35 +1161,43 @@
 "weight": 0.0012
 },
 {
-"symbol": "SPG",
+"symbol": "ITW",
 "weight": 0.0012
 },
 {
-"symbol": "CL",
+"symbol": "INTU",
 "weight": 0.0012
 },
 {
-"symbol": "HCA",
-"weight": 0.0011
+"symbol": "GM",
+"weight": 0.0012
+},
+{
+"symbol": "NOC",
+"weight": 0.0012
+},
+{
+"symbol": "ORLY",
+"weight": 0.0012
+},
+{
+"symbol": "FCX",
+"weight": 0.0012
 },
 {
 "symbol": "MCO",
-"weight": 0.0011
+"weight": 0.0012
 },
 {
-"symbol": "URI",
-"weight": 0.0011
+"symbol": "ECL",
+"weight": 0.0012
 },
 {
-"symbol": "APD",
-"weight": 0.0011
+"symbol": "NSC",
+"weight": 0.0012
 },
 {
-"symbol": "AON",
-"weight": 0.0011
-},
-{
-"symbol": "MPWR",
+"symbol": "AEP",
 "weight": 0.0011
 },
 {
@@ -1225,15 +1205,15 @@
 "weight": 0.0011
 },
 {
-"symbol": "AJG",
+"symbol": "VRT",
 "weight": 0.0011
 },
 {
-"symbol": "NXPI",
+"symbol": "ALL",
 "weight": 0.0011
 },
 {
-"symbol": "ROST",
+"symbol": "COR",
 "weight": 0.0011
 },
 {
@@ -1241,51 +1221,39 @@
 "weight": 0.0011
 },
 {
-"symbol": "AEP",
+"symbol": "APD",
 "weight": 0.0011
 },
 {
-"symbol": "HPE",
-"weight": 0.001
-},
-{
-"symbol": "KMI",
-"weight": 0.001
-},
-{
 "symbol": "TRGP",
-"weight": 0.001
+"weight": 0.0011
 },
 {
-"symbol": "BE",
-"weight": 0.001
+"symbol": "TDG",
+"weight": 0.0011
 },
 {
-"symbol": "ALL",
-"weight": 0.001
+"symbol": "SLB",
+"weight": 0.0011
 },
 {
-"symbol": "KKR",
-"weight": 0.001
+"symbol": "HCA",
+"weight": 0.0011
 },
 {
-"symbol": "NUE",
-"weight": 0.001
+"symbol": "KMB",
+"weight": 0.0011
 },
 {
-"symbol": "MNST",
-"weight": 0.001
+"symbol": "AON",
+"weight": 0.0011
 },
 {
-"symbol": "CRH",
-"weight": 0.001
+"symbol": "URI",
+"weight": 0.0011
 },
 {
-"symbol": "FLEX",
-"weight": 0.001
-},
-{
-"symbol": "FAST",
+"symbol": "MPWR",
 "weight": 0.001
 },
 {
@@ -1293,15 +1261,27 @@
 "weight": 0.001
 },
 {
+"symbol": "KMI",
+"weight": 0.001
+},
+{
+"symbol": "MNST",
+"weight": 0.001
+},
+{
+"symbol": "FAST",
+"weight": 0.001
+},
+{
 "symbol": "DDOG",
 "weight": 0.001
 },
 {
-"symbol": "CMI",
+"symbol": "NUE",
 "weight": 0.001
 },
 {
-"symbol": "COR",
+"symbol": "HPE",
 "weight": 0.001
 },
 {
@@ -1309,7 +1289,19 @@
 "weight": 0.001
 },
 {
-"symbol": "TDG",
+"symbol": "KKR",
+"weight": 0.001
+},
+{
+"symbol": "NXPI",
+"weight": 0.001
+},
+{
+"symbol": "EW",
+"weight": 0.001
+},
+{
+"symbol": "CMI",
 "weight": 0.001
 },
 {
@@ -1317,11 +1309,15 @@
 "weight": 0.001
 },
 {
-"symbol": "RMD",
+"symbol": "CAH",
 "weight": 0.001
 },
 {
-"symbol": "CAH",
+"symbol": "ROST",
+"weight": 0.001
+},
+{
+"symbol": "CRH",
 "weight": 0.001
 },
 {
@@ -1329,39 +1325,7 @@
 "weight": 0.001
 },
 {
-"symbol": "KMB",
-"weight": 0.001
-},
-{
 "symbol": "TFC",
-"weight": 0.0009
-},
-{
-"symbol": "AME",
-"weight": 0.0009
-},
-{
-"symbol": "HOOD",
-"weight": 0.0009
-},
-{
-"symbol": "D",
-"weight": 0.0009
-},
-{
-"symbol": "PSA",
-"weight": 0.0009
-},
-{
-"symbol": "O",
-"weight": 0.0009
-},
-{
-"symbol": "EW",
-"weight": 0.0009
-},
-{
-"symbol": "APO",
 "weight": 0.0009
 },
 {
@@ -1369,7 +1333,7 @@
 "weight": 0.0009
 },
 {
-"symbol": "OKE",
+"symbol": "BDX",
 "weight": 0.0009
 },
 {
@@ -1377,19 +1341,59 @@
 "weight": 0.0009
 },
 {
-"symbol": "IDXX",
-"weight": 0.0009
-},
-{
-"symbol": "BDX",
-"weight": 0.0009
-},
-{
 "symbol": "PCAR",
 "weight": 0.0009
 },
 {
-"symbol": "RSG",
+"symbol": "BE",
+"weight": 0.0009
+},
+{
+"symbol": "CVNA",
+"weight": 0.0009
+},
+{
+"symbol": "O",
+"weight": 0.0009
+},
+{
+"symbol": "HOOD",
+"weight": 0.0009
+},
+{
+"symbol": "PSA",
+"weight": 0.0009
+},
+{
+"symbol": "D",
+"weight": 0.0009
+},
+{
+"symbol": "APO",
+"weight": 0.0009
+},
+{
+"symbol": "AME",
+"weight": 0.0009
+},
+{
+"symbol": "OKE",
+"weight": 0.0009
+},
+{
+"symbol": "IDXX",
+"weight": 0.0009
+},
+{
+"symbol": "PYPL",
+"weight": 0.0008
+},
+{
+"symbol": "SRE",
+"weight": 0.0008
+},
+{
+"symbol": "ROP",
 "weight": 0.0008
 },
 {
@@ -1397,19 +1401,23 @@
 "weight": 0.0008
 },
 {
-"symbol": "HONA",
+"symbol": "WAB",
 "weight": 0.0008
 },
 {
-"symbol": "LITE",
+"symbol": "XEL",
 "weight": 0.0008
 },
 {
-"symbol": "KEYS",
+"symbol": "RSG",
 "weight": 0.0008
 },
 {
 "symbol": "CMG",
+"weight": 0.0008
+},
+{
+"symbol": "BKR",
 "weight": 0.0008
 },
 {
@@ -1421,11 +1429,7 @@
 "weight": 0.0008
 },
 {
-"symbol": "BKR",
-"weight": 0.0008
-},
-{
-"symbol": "CVNA",
+"symbol": "LITE",
 "weight": 0.0008
 },
 {
@@ -1433,27 +1437,7 @@
 "weight": 0.0008
 },
 {
-"symbol": "ULTA",
-"weight": 0.0008
-},
-{
-"symbol": "WAB",
-"weight": 0.0008
-},
-{
-"symbol": "VICI",
-"weight": 0.0008
-},
-{
-"symbol": "ETR",
-"weight": 0.0008
-},
-{
-"symbol": "SRE",
-"weight": 0.0008
-},
-{
-"symbol": "F",
+"symbol": "MSCI",
 "weight": 0.0008
 },
 {
@@ -1461,23 +1445,31 @@
 "weight": 0.0008
 },
 {
+"symbol": "MET",
+"weight": 0.0008
+},
+{
+"symbol": "ETR",
+"weight": 0.0008
+},
+{
+"symbol": "DVN",
+"weight": 0.0008
+},
+{
+"symbol": "DAL",
+"weight": 0.0008
+},
+{
+"symbol": "WAT",
+"weight": 0.0008
+},
+{
+"symbol": "KEYS",
+"weight": 0.0008
+},
+{
 "symbol": "KDP",
-"weight": 0.0008
-},
-{
-"symbol": "XEL",
-"weight": 0.0008
-},
-{
-"symbol": "LHX",
-"weight": 0.0008
-},
-{
-"symbol": "COHR",
-"weight": 0.0008
-},
-{
-"symbol": "PYPL",
 "weight": 0.0008
 },
 {
@@ -1489,83 +1481,23 @@
 "weight": 0.0008
 },
 {
-"symbol": "MET",
+"symbol": "LHX",
 "weight": 0.0008
 },
 {
-"symbol": "DAL",
-"weight": 0.0008
-},
-{
-"symbol": "DVN",
+"symbol": "HONA",
 "weight": 0.0008
 },
 {
 "symbol": "VMRK",
+"weight": 0.0008
+},
+{
+"symbol": "YUM",
 "weight": 0.0007
 },
 {
-"symbol": "ROP",
-"weight": 0.0007
-},
-{
-"symbol": "AMP",
-"weight": 0.0007
-},
-{
-"symbol": "VYLR",
-"weight": 0.0007
-},
-{
-"symbol": "WAT",
-"weight": 0.0007
-},
-{
-"symbol": "VTR",
-"weight": 0.0007
-},
-{
-"symbol": "EBAY",
-"weight": 0.0007
-},
-{
-"symbol": "PRU",
-"weight": 0.0007
-},
-{
-"symbol": "ROK",
-"weight": 0.0007
-},
-{
-"symbol": "FITB",
-"weight": 0.0007
-},
-{
-"symbol": "STT",
-"weight": 0.0007
-},
-{
-"symbol": "TTWO",
-"weight": 0.0007
-},
-{
-"symbol": "FIX",
-"weight": 0.0007
-},
-{
-"symbol": "ED",
-"weight": 0.0007
-},
-{
-"symbol": "MSCI",
-"weight": 0.0007
-},
-{
-"symbol": "NKE",
-"weight": 0.0007
-},
-{
-"symbol": "EXC",
+"symbol": "BIIB",
 "weight": 0.0007
 },
 {
@@ -1573,11 +1505,55 @@
 "weight": 0.0007
 },
 {
+"symbol": "TTWO",
+"weight": 0.0007
+},
+{
 "symbol": "CARR",
 "weight": 0.0007
 },
 {
-"symbol": "CIEN",
+"symbol": "F",
+"weight": 0.0007
+},
+{
+"symbol": "IQV",
+"weight": 0.0007
+},
+{
+"symbol": "FITB",
+"weight": 0.0007
+},
+{
+"symbol": "ROK",
+"weight": 0.0007
+},
+{
+"symbol": "STT",
+"weight": 0.0007
+},
+{
+"symbol": "NKE",
+"weight": 0.0007
+},
+{
+"symbol": "EBAY",
+"weight": 0.0007
+},
+{
+"symbol": "EXC",
+"weight": 0.0007
+},
+{
+"symbol": "COHR",
+"weight": 0.0007
+},
+{
+"symbol": "ED",
+"weight": 0.0007
+},
+{
+"symbol": "AMP",
 "weight": 0.0007
 },
 {
@@ -1585,35 +1561,23 @@
 "weight": 0.0007
 },
 {
-"symbol": "YUM",
+"symbol": "VTR",
 "weight": 0.0007
 },
 {
-"symbol": "ACGL",
-"weight": 0.0006
+"symbol": "VEEV",
+"weight": 0.0007
 },
 {
-"symbol": "WEC",
-"weight": 0.0006
+"symbol": "VYLR",
+"weight": 0.0007
 },
 {
 "symbol": "VST",
-"weight": 0.0006
+"weight": 0.0007
 },
 {
-"symbol": "VEEV",
-"weight": 0.0006
-},
-{
-"symbol": "VMC",
-"weight": 0.0006
-},
-{
-"symbol": "IQV",
-"weight": 0.0006
-},
-{
-"symbol": "NTAP",
+"symbol": "CCL",
 "weight": 0.0006
 },
 {
@@ -1621,11 +1585,71 @@
 "weight": 0.0006
 },
 {
-"symbol": "P",
+"symbol": "NTAP",
+"weight": 0.0006
+},
+{
+"symbol": "CIEN",
+"weight": 0.0006
+},
+{
+"symbol": "TER",
+"weight": 0.0006
+},
+{
+"symbol": "CBOE",
+"weight": 0.0006
+},
+{
+"symbol": "ZTS",
+"weight": 0.0006
+},
+{
+"symbol": "CBRE",
+"weight": 0.0006
+},
+{
+"symbol": "WEC",
+"weight": 0.0006
+},
+{
+"symbol": "ACGL",
+"weight": 0.0006
+},
+{
+"symbol": "CCI",
+"weight": 0.0006
+},
+{
+"symbol": "SYY",
 "weight": 0.0006
 },
 {
 "symbol": "PEG",
+"weight": 0.0006
+},
+{
+"symbol": "PRU",
+"weight": 0.0006
+},
+{
+"symbol": "RMD",
+"weight": 0.0006
+},
+{
+"symbol": "DHI",
+"weight": 0.0006
+},
+{
+"symbol": "IBKR",
+"weight": 0.0006
+},
+{
+"symbol": "KR",
+"weight": 0.0006
+},
+{
+"symbol": "FIX",
 "weight": 0.0006
 },
 {
@@ -1637,27 +1661,7 @@
 "weight": 0.0006
 },
 {
-"symbol": "SYY",
-"weight": 0.0006
-},
-{
-"symbol": "TER",
-"weight": 0.0006
-},
-{
-"symbol": "CCL",
-"weight": 0.0006
-},
-{
-"symbol": "CBOE",
-"weight": 0.0006
-},
-{
-"symbol": "CBRE",
-"weight": 0.0006
-},
-{
-"symbol": "KR",
+"symbol": "OKTA",
 "weight": 0.0006
 },
 {
@@ -1665,7 +1669,11 @@
 "weight": 0.0006
 },
 {
-"symbol": "BIIB",
+"symbol": "WDAY",
+"weight": 0.0006
+},
+{
+"symbol": "P",
 "weight": 0.0006
 },
 {
@@ -1673,79 +1681,15 @@
 "weight": 0.0006
 },
 {
-"symbol": "DHI",
+"symbol": "VMC",
 "weight": 0.0006
 },
 {
-"symbol": "CCI",
-"weight": 0.0006
-},
-{
-"symbol": "IBKR",
+"symbol": "TDY",
 "weight": 0.0005
 },
 {
-"symbol": "IRM",
-"weight": 0.0005
-},
-{
-"symbol": "AEE",
-"weight": 0.0005
-},
-{
-"symbol": "AWK",
-"weight": 0.0005
-},
-{
-"symbol": "ATO",
-"weight": 0.0005
-},
-{
-"symbol": "ODFL",
-"weight": 0.0005
-},
-{
-"symbol": "PCG",
-"weight": 0.0005
-},
-{
-"symbol": "IR",
-"weight": 0.0005
-},
-{
-"symbol": "MTD",
-"weight": 0.0005
-},
-{
-"symbol": "FISV",
-"weight": 0.0005
-},
-{
-"symbol": "EXR",
-"weight": 0.0005
-},
-{
-"symbol": "NTRS",
-"weight": 0.0005
-},
-{
-"symbol": "MCHP",
-"weight": 0.0005
-},
-{
-"symbol": "LYV",
-"weight": 0.0005
-},
-{
-"symbol": "MLM",
-"weight": 0.0005
-},
-{
-"symbol": "HBAN",
-"weight": 0.0005
-},
-{
-"symbol": "ADM",
+"symbol": "EXPE",
 "weight": 0.0005
 },
 {
@@ -1753,7 +1697,79 @@
 "weight": 0.0005
 },
 {
+"symbol": "HPQ",
+"weight": 0.0005
+},
+{
+"symbol": "HBAN",
+"weight": 0.0005
+},
+{
+"symbol": "AXON",
+"weight": 0.0005
+},
+{
+"symbol": "CINF",
+"weight": 0.0005
+},
+{
+"symbol": "CNC",
+"weight": 0.0005
+},
+{
+"symbol": "ATO",
+"weight": 0.0005
+},
+{
 "symbol": "WTW",
+"weight": 0.0005
+},
+{
+"symbol": "AEE",
+"weight": 0.0005
+},
+{
+"symbol": "CTSH",
+"weight": 0.0005
+},
+{
+"symbol": "IRM",
+"weight": 0.0005
+},
+{
+"symbol": "NTRS",
+"weight": 0.0005
+},
+{
+"symbol": "DXCM",
+"weight": 0.0005
+},
+{
+"symbol": "DG",
+"weight": 0.0005
+},
+{
+"symbol": "MCHP",
+"weight": 0.0005
+},
+{
+"symbol": "ULTA",
+"weight": 0.0005
+},
+{
+"symbol": "PCG",
+"weight": 0.0005
+},
+{
+"symbol": "TWLO",
+"weight": 0.0005
+},
+{
+"symbol": "ODFL",
+"weight": 0.0005
+},
+{
+"symbol": "UAL",
 "weight": 0.0005
 },
 {
@@ -1761,15 +1777,51 @@
 "weight": 0.0005
 },
 {
-"symbol": "ARES",
+"symbol": "IR",
 "weight": 0.0005
 },
 {
-"symbol": "OKTA",
+"symbol": "VLTO",
 "weight": 0.0005
 },
 {
-"symbol": "OTIS",
+"symbol": "ADM",
+"weight": 0.0005
+},
+{
+"symbol": "EL",
+"weight": 0.0005
+},
+{
+"symbol": "MTB",
+"weight": 0.0005
+},
+{
+"symbol": "EXR",
+"weight": 0.0005
+},
+{
+"symbol": "EQT",
+"weight": 0.0005
+},
+{
+"symbol": "MLM",
+"weight": 0.0005
+},
+{
+"symbol": "LYV",
+"weight": 0.0005
+},
+{
+"symbol": "DLTR",
+"weight": 0.0005
+},
+{
+"symbol": "MTD",
+"weight": 0.0005
+},
+{
+"symbol": "STLD",
 "weight": 0.0005
 },
 {
@@ -1785,63 +1837,39 @@
 "weight": 0.0005
 },
 {
-"symbol": "EQT",
+"symbol": "DTE",
 "weight": 0.0005
 },
 {
-"symbol": "DG",
+"symbol": "ARES",
 "weight": 0.0005
 },
 {
-"symbol": "DXCM",
+"symbol": "AWK",
 "weight": 0.0005
 },
 {
-"symbol": "CINF",
-"weight": 0.0005
+"symbol": "DOV",
+"weight": 0.0004
 },
 {
-"symbol": "WDAY",
-"weight": 0.0005
+"symbol": "FOXA",
+"weight": 0.0004
 },
 {
-"symbol": "UAL",
-"weight": 0.0005
+"symbol": "BR",
+"weight": 0.0004
 },
 {
-"symbol": "ZTS",
-"weight": 0.0005
+"symbol": "WST",
+"weight": 0.0004
 },
 {
-"symbol": "EL",
-"weight": 0.0005
-},
-{
-"symbol": "TDY",
-"weight": 0.0005
-},
-{
-"symbol": "CNC",
-"weight": 0.0005
-},
-{
-"symbol": "TWLO",
-"weight": 0.0005
+"symbol": "CDW",
+"weight": 0.0004
 },
 {
 "symbol": "CHD",
-"weight": 0.0004
-},
-{
-"symbol": "CNP",
-"weight": 0.0004
-},
-{
-"symbol": "CFG",
-"weight": 0.0004
-},
-{
-"symbol": "AXON",
 "weight": 0.0004
 },
 {
@@ -1849,63 +1877,19 @@
 "weight": 0.0004
 },
 {
-"symbol": "TROW",
+"symbol": "CNP",
 "weight": 0.0004
 },
 {
-"symbol": "XYL",
+"symbol": "VRSK",
 "weight": 0.0004
 },
 {
-"symbol": "HSY",
+"symbol": "VRSN",
 "weight": 0.0004
 },
 {
-"symbol": "DLTR",
-"weight": 0.0004
-},
-{
-"symbol": "STE",
-"weight": 0.0004
-},
-{
-"symbol": "TPR",
-"weight": 0.0004
-},
-{
-"symbol": "DRI",
-"weight": 0.0004
-},
-{
-"symbol": "EIX",
-"weight": 0.0004
-},
-{
-"symbol": "DOV",
-"weight": 0.0004
-},
-{
-"symbol": "CTSH",
-"weight": 0.0004
-},
-{
-"symbol": "DTE",
-"weight": 0.0004
-},
-{
-"symbol": "HAL",
-"weight": 0.0004
-},
-{
-"symbol": "HPQ",
-"weight": 0.0004
-},
-{
-"symbol": "ES",
-"weight": 0.0004
-},
-{
-"symbol": "HUBB",
+"symbol": "WSM",
 "weight": 0.0004
 },
 {
@@ -1917,15 +1901,11 @@
 "weight": 0.0004
 },
 {
-"symbol": "PPG",
+"symbol": "OTIS",
 "weight": 0.0004
 },
 {
-"symbol": "RJF",
-"weight": 0.0004
-},
-{
-"symbol": "CPRT",
+"symbol": "STZ",
 "weight": 0.0004
 },
 {
@@ -1933,19 +1913,35 @@
 "weight": 0.0004
 },
 {
-"symbol": "LUV",
-"weight": 0.0004
-},
-{
 "symbol": "PPL",
 "weight": 0.0004
 },
 {
-"symbol": "RF",
+"symbol": "PPG",
 "weight": 0.0004
 },
 {
-"symbol": "PHM",
+"symbol": "XYL",
+"weight": 0.0004
+},
+{
+"symbol": "HSY",
+"weight": 0.0004
+},
+{
+"symbol": "VTRS",
+"weight": 0.0004
+},
+{
+"symbol": "KHC",
+"weight": 0.0004
+},
+{
+"symbol": "VICI",
+"weight": 0.0004
+},
+{
+"symbol": "CMS",
 "weight": 0.0004
 },
 {
@@ -1953,11 +1949,19 @@
 "weight": 0.0004
 },
 {
-"symbol": "JBL",
+"symbol": "ES",
 "weight": 0.0004
 },
 {
-"symbol": "EXPE",
+"symbol": "EIX",
+"weight": 0.0004
+},
+{
+"symbol": "CFG",
+"weight": 0.0004
+},
+{
+"symbol": "HUBB",
 "weight": 0.0004
 },
 {
@@ -1965,7 +1969,23 @@
 "weight": 0.0004
 },
 {
-"symbol": "VLTO",
+"symbol": "JBL",
+"weight": 0.0004
+},
+{
+"symbol": "HAL",
+"weight": 0.0004
+},
+{
+"symbol": "TPR",
+"weight": 0.0004
+},
+{
+"symbol": "FLEX",
+"weight": 0.0004
+},
+{
+"symbol": "FISV",
 "weight": 0.0004
 },
 {
@@ -1973,15 +1993,35 @@
 "weight": 0.0004
 },
 {
-"symbol": "VRSN",
+"symbol": "RJF",
 "weight": 0.0004
 },
 {
-"symbol": "VRSK",
+"symbol": "RF",
+"weight": 0.0004
+},
+{
+"symbol": "STE",
+"weight": 0.0004
+},
+{
+"symbol": "CPRT",
+"weight": 0.0004
+},
+{
+"symbol": "DRI",
+"weight": 0.0004
+},
+{
+"symbol": "PHM",
 "weight": 0.0004
 },
 {
 "symbol": "FFIV",
+"weight": 0.0004
+},
+{
+"symbol": "KEY",
 "weight": 0.0003
 },
 {
@@ -1989,27 +2029,19 @@
 "weight": 0.0003
 },
 {
-"symbol": "FOXA",
+"symbol": "GIS",
 "weight": 0.0003
 },
 {
-"symbol": "FSLR",
+"symbol": "J",
 "weight": 0.0003
 },
 {
-"symbol": "KIM",
+"symbol": "GEN",
 "weight": 0.0003
 },
 {
-"symbol": "IEX",
-"weight": 0.0003
-},
-{
-"symbol": "ALLE",
-"weight": 0.0003
-},
-{
-"symbol": "KEY",
+"symbol": "GPC",
 "weight": 0.0003
 },
 {
@@ -2017,63 +2049,7 @@
 "weight": 0.0003
 },
 {
-"symbol": "LNT",
-"weight": 0.0003
-},
-{
-"symbol": "WRB",
-"weight": 0.0003
-},
-{
-"symbol": "TSCO",
-"weight": 0.0003
-},
-{
-"symbol": "ZBH",
-"weight": 0.0003
-},
-{
-"symbol": "TSN",
-"weight": 0.0003
-},
-{
-"symbol": "KHC",
-"weight": 0.0003
-},
-{
-"symbol": "BBY",
-"weight": 0.0003
-},
-{
-"symbol": "BR",
-"weight": 0.0003
-},
-{
-"symbol": "BALL",
-"weight": 0.0003
-},
-{
-"symbol": "CDW",
-"weight": 0.0003
-},
-{
-"symbol": "SYF",
-"weight": 0.0003
-},
-{
-"symbol": "BRO",
-"weight": 0.0003
-},
-{
-"symbol": "CHTR",
-"weight": 0.0003
-},
-{
-"symbol": "TPL",
-"weight": 0.0003
-},
-{
-"symbol": "CHRW",
+"symbol": "TROW",
 "weight": 0.0003
 },
 {
@@ -2085,11 +2061,71 @@
 "weight": 0.0003
 },
 {
-"symbol": "PTC",
+"symbol": "BBY",
 "weight": 0.0003
 },
 {
-"symbol": "CMS",
+"symbol": "AMCR",
+"weight": 0.0003
+},
+{
+"symbol": "BALL",
+"weight": 0.0003
+},
+{
+"symbol": "ALLE",
+"weight": 0.0003
+},
+{
+"symbol": "ZBH",
+"weight": 0.0003
+},
+{
+"symbol": "LNT",
+"weight": 0.0003
+},
+{
+"symbol": "KIM",
+"weight": 0.0003
+},
+{
+"symbol": "GPN",
+"weight": 0.0003
+},
+{
+"symbol": "CHRW",
+"weight": 0.0003
+},
+{
+"symbol": "HST",
+"weight": 0.0003
+},
+{
+"symbol": "LDOS",
+"weight": 0.0003
+},
+{
+"symbol": "HAS",
+"weight": 0.0003
+},
+{
+"symbol": "CHTR",
+"weight": 0.0003
+},
+{
+"symbol": "MAS",
+"weight": 0.0003
+},
+{
+"symbol": "EVRG",
+"weight": 0.0003
+},
+{
+"symbol": "PFG",
+"weight": 0.0003
+},
+{
+"symbol": "PTC",
 "weight": 0.0003
 },
 {
@@ -2101,47 +2137,11 @@
 "weight": 0.0003
 },
 {
-"symbol": "PKG",
-"weight": 0.0003
-},
-{
-"symbol": "PFG",
-"weight": 0.0003
-},
-{
-"symbol": "EFX",
-"weight": 0.0003
-},
-{
-"symbol": "DOW",
-"weight": 0.0003
-},
-{
-"symbol": "STZ",
-"weight": 0.0003
-},
-{
-"symbol": "DD",
-"weight": 0.0003
-},
-{
-"symbol": "FTV",
-"weight": 0.0003
-},
-{
-"symbol": "NI",
-"weight": 0.0003
-},
-{
-"symbol": "SWK",
-"weight": 0.0003
-},
-{
 "symbol": "SWKS",
 "weight": 0.0003
 },
 {
-"symbol": "SW",
+"symbol": "SN",
 "weight": 0.0003
 },
 {
@@ -2149,11 +2149,75 @@
 "weight": 0.0003
 },
 {
-"symbol": "VTRS",
+"symbol": "SW",
 "weight": 0.0003
 },
 {
-"symbol": "J",
+"symbol": "SYF",
+"weight": 0.0003
+},
+{
+"symbol": "SWK",
+"weight": 0.0003
+},
+{
+"symbol": "LUV",
+"weight": 0.0003
+},
+{
+"symbol": "NRG",
+"weight": 0.0003
+},
+{
+"symbol": "NI",
+"weight": 0.0003
+},
+{
+"symbol": "DOW",
+"weight": 0.0003
+},
+{
+"symbol": "NDSN",
+"weight": 0.0003
+},
+{
+"symbol": "FTV",
+"weight": 0.0003
+},
+{
+"symbol": "DD",
+"weight": 0.0003
+},
+{
+"symbol": "L",
+"weight": 0.0003
+},
+{
+"symbol": "ESS",
+"weight": 0.0003
+},
+{
+"symbol": "TSN",
+"weight": 0.0003
+},
+{
+"symbol": "PKG",
+"weight": 0.0003
+},
+{
+"symbol": "EFX",
+"weight": 0.0003
+},
+{
+"symbol": "TYL",
+"weight": 0.0003
+},
+{
+"symbol": "WRB",
+"weight": 0.0003
+},
+{
+"symbol": "AKAM",
 "weight": 0.0003
 },
 {
@@ -2165,79 +2229,27 @@
 "weight": 0.0003
 },
 {
-"symbol": "GPN",
-"weight": 0.0003
-},
-{
-"symbol": "GIS",
-"weight": 0.0003
-},
-{
-"symbol": "GPC",
-"weight": 0.0003
-},
-{
-"symbol": "MAS",
-"weight": 0.0003
-},
-{
-"symbol": "LDOS",
-"weight": 0.0003
-},
-{
-"symbol": "L",
-"weight": 0.0003
-},
-{
-"symbol": "GEN",
-"weight": 0.0003
-},
-{
-"symbol": "ESS",
-"weight": 0.0003
-},
-{
-"symbol": "NDSN",
-"weight": 0.0003
-},
-{
-"symbol": "APA",
-"weight": 0.0003
-},
-{
-"symbol": "AMCR",
-"weight": 0.0003
-},
-{
 "symbol": "INCY",
 "weight": 0.0003
 },
 {
-"symbol": "EVRG",
+"symbol": "TSCO",
 "weight": 0.0003
 },
 {
-"symbol": "NRG",
+"symbol": "BRO",
 "weight": 0.0003
 },
 {
-"symbol": "HST",
+"symbol": "TPL",
 "weight": 0.0003
 },
 {
-"symbol": "WY",
-"weight": 0.0002
+"symbol": "IEX",
+"weight": 0.0003
 },
 {
-"symbol": "JKHY",
-"weight": 0.0002
-},
-{
-"symbol": "HII",
-"weight": 0.0002
-},
-{
-"symbol": "ALGN",
+"symbol": "APA",
 "weight": 0.0002
 },
 {
@@ -2245,43 +2257,11 @@
 "weight": 0.0002
 },
 {
-"symbol": "SJM",
-"weight": 0.0002
-},
-{
-"symbol": "INVH",
-"weight": 0.0002
-},
-{
-"symbol": "GL",
-"weight": 0.0002
-},
-{
 "symbol": "IVZ",
 "weight": 0.0002
 },
 {
-"symbol": "DOC",
-"weight": 0.0002
-},
-{
-"symbol": "FDS",
-"weight": 0.0002
-},
-{
-"symbol": "FIS",
-"weight": 0.0002
-},
-{
-"symbol": "FDXF",
-"weight": 0.0002
-},
-{
-"symbol": "BAX",
-"weight": 0.0002
-},
-{
-"symbol": "AVY",
+"symbol": "PODD",
 "weight": 0.0002
 },
 {
@@ -2289,147 +2269,7 @@
 "weight": 0.0002
 },
 {
-"symbol": "SOLV",
-"weight": 0.0002
-},
-{
-"symbol": "DECK",
-"weight": 0.0002
-},
-{
-"symbol": "CSGP",
-"weight": 0.0002
-},
-{
-"symbol": "CLX",
-"weight": 0.0002
-},
-{
-"symbol": "ROL",
-"weight": 0.0002
-},
-{
-"symbol": "REG",
-"weight": 0.0002
-},
-{
-"symbol": "RDDT",
-"weight": 0.0002
-},
-{
-"symbol": "RL",
-"weight": 0.0002
-},
-{
-"symbol": "AIZ",
-"weight": 0.0002
-},
-{
-"symbol": "SMCI",
-"weight": 0.0002
-},
-{
-"symbol": "FICO",
-"weight": 0.0002
-},
-{
-"symbol": "MAA",
-"weight": 0.0002
-},
-{
-"symbol": "EG",
-"weight": 0.0002
-},
-{
-"symbol": "GNRC",
-"weight": 0.0002
-},
-{
-"symbol": "IT",
-"weight": 0.0002
-},
-{
-"symbol": "LYB",
-"weight": 0.0002
-},
-{
-"symbol": "MKC",
-"weight": 0.0002
-},
-{
-"symbol": "LEN",
-"weight": 0.0002
-},
-{
-"symbol": "LVS",
-"weight": 0.0002
-},
-{
-"symbol": "LII",
-"weight": 0.0002
-},
-{
-"symbol": "LULU",
-"weight": 0.0002
-},
-{
-"symbol": "GDDY",
-"weight": 0.0002
-},
-{
-"symbol": "HAS",
-"weight": 0.0002
-},
-{
-"symbol": "BEN",
-"weight": 0.0002
-},
-{
-"symbol": "NVR",
-"weight": 0.0002
-},
-{
-"symbol": "PNW",
-"weight": 0.0002
-},
-{
-"symbol": "PNR",
-"weight": 0.0002
-},
-{
-"symbol": "DPZ",
-"weight": 0.0002
-},
-{
-"symbol": "ECHO",
-"weight": 0.0002
-},
-{
-"symbol": "ZBRA",
-"weight": 0.0002
-},
-{
-"symbol": "AKAM",
-"weight": 0.0002
-},
-{
-"symbol": "TRMB",
-"weight": 0.0002
-},
-{
-"symbol": "UDR",
-"weight": 0.0002
-},
-{
 "symbol": "TXT",
-"weight": 0.0002
-},
-{
-"symbol": "TKO",
-"weight": 0.0002
-},
-{
-"symbol": "TYL",
 "weight": 0.0002
 },
 {
@@ -2441,15 +2281,207 @@
 "weight": 0.0002
 },
 {
+"symbol": "WY",
+"weight": 0.0002
+},
+{
+"symbol": "UDR",
+"weight": 0.0002
+},
+{
+"symbol": "TRMB",
+"weight": 0.0002
+},
+{
+"symbol": "TKO",
+"weight": 0.0002
+},
+{
+"symbol": "BAX",
+"weight": 0.0002
+},
+{
+"symbol": "GL",
+"weight": 0.0002
+},
+{
+"symbol": "GDDY",
+"weight": 0.0002
+},
+{
+"symbol": "DOC",
+"weight": 0.0002
+},
+{
+"symbol": "NVR",
+"weight": 0.0002
+},
+{
+"symbol": "CSGP",
+"weight": 0.0002
+},
+{
+"symbol": "PNW",
+"weight": 0.0002
+},
+{
+"symbol": "PNR",
+"weight": 0.0002
+},
+{
+"symbol": "RDDT",
+"weight": 0.0002
+},
+{
+"symbol": "RL",
+"weight": 0.0002
+},
+{
+"symbol": "DECK",
+"weight": 0.0002
+},
+{
+"symbol": "BEN",
+"weight": 0.0002
+},
+{
+"symbol": "SOLV",
+"weight": 0.0002
+},
+{
+"symbol": "ROL",
+"weight": 0.0002
+},
+{
+"symbol": "RKT",
+"weight": 0.0002
+},
+{
+"symbol": "REG",
+"weight": 0.0002
+},
+{
+"symbol": "ECHO",
+"weight": 0.0002
+},
+{
+"symbol": "DPZ",
+"weight": 0.0002
+},
+{
+"symbol": "NWSA",
+"weight": 0.0002
+},
+{
+"symbol": "MAA",
+"weight": 0.0002
+},
+{
+"symbol": "SMCI",
+"weight": 0.0002
+},
+{
+"symbol": "FSLR",
+"weight": 0.0002
+},
+{
+"symbol": "FIS",
+"weight": 0.0002
+},
+{
+"symbol": "FDXF",
+"weight": 0.0002
+},
+{
+"symbol": "FICO",
+"weight": 0.0002
+},
+{
+"symbol": "FDS",
+"weight": 0.0002
+},
+{
+"symbol": "EG",
+"weight": 0.0002
+},
+{
+"symbol": "MKC",
+"weight": 0.0002
+},
+{
+"symbol": "LYB",
+"weight": 0.0002
+},
+{
+"symbol": "LULU",
+"weight": 0.0002
+},
+{
+"symbol": "LII",
+"weight": 0.0002
+},
+{
+"symbol": "LEN",
+"weight": 0.0002
+},
+{
+"symbol": "AVY",
+"weight": 0.0002
+},
+{
+"symbol": "ZBRA",
+"weight": 0.0002
+},
+{
+"symbol": "AIZ",
+"weight": 0.0002
+},
+{
+"symbol": "INVH",
+"weight": 0.0002
+},
+{
+"symbol": "LVS",
+"weight": 0.0002
+},
+{
+"symbol": "HII",
+"weight": 0.0002
+},
+{
+"symbol": "CLX",
+"weight": 0.0002
+},
+{
 "symbol": "CPT",
 "weight": 0.0002
 },
 {
-"symbol": "APTV",
+"symbol": "ALGN",
+"weight": 0.0002
+},
+{
+"symbol": "JKHY",
+"weight": 0.0002
+},
+{
+"symbol": "IT",
+"weight": 0.0002
+},
+{
+"symbol": "GNRC",
+"weight": 0.0002
+},
+{
+"symbol": "SJM",
+"weight": 0.0002
+},
+{
+"symbol": "BF-B",
 "weight": 0.0001
 },
 {
-"symbol": "ARE",
+"symbol": "APTV",
 "weight": 0.0001
 },
 {
@@ -2457,15 +2489,7 @@
 "weight": 0.0001
 },
 {
-"symbol": "PODD",
-"weight": 0.0001
-},
-{
-"symbol": "FOX",
-"weight": 0.0001
-},
-{
-"symbol": "FRT",
+"symbol": "MOS",
 "weight": 0.0001
 },
 {
@@ -2473,35 +2497,11 @@
 "weight": 0.0001
 },
 {
-"symbol": "NCLH",
-"weight": 0.0001
-},
-{
-"symbol": "NWS",
-"weight": 0.0001
-},
-{
-"symbol": "NWSA",
-"weight": 0.0001
-},
-{
-"symbol": "HSIC",
-"weight": 0.0001
-},
-{
 "symbol": "MGM",
 "weight": 0.0001
 },
 {
-"symbol": "HRL",
-"weight": 0.0001
-},
-{
-"symbol": "MOS",
-"weight": 0.0001
-},
-{
-"symbol": "DVA",
+"symbol": "AOS",
 "weight": 0.0001
 },
 {
@@ -2509,15 +2509,39 @@
 "weight": 0.0001
 },
 {
+"symbol": "FOX",
+"weight": 0.0001
+},
+{
+"symbol": "DVA",
+"weight": 0.0001
+},
+{
+"symbol": "NWS",
+"weight": 0.0001
+},
+{
+"symbol": "FRT",
+"weight": 0.0001
+},
+{
+"symbol": "HRL",
+"weight": 0.0001
+},
+{
 "symbol": "WYNN",
 "weight": 0.0001
 },
 {
-"symbol": "BF-B",
+"symbol": "NCLH",
 "weight": 0.0001
 },
 {
-"symbol": "AOS",
+"symbol": "HSIC",
+"weight": 0.0001
+},
+{
+"symbol": "ARE",
 "weight": 0.0001
 }
 ]
@@ -2682,20 +2706,20 @@
 },
 "NXPI": {
 "quarter": "2026-09-30",
-"rev_yoy": 0.19362041467304625,
-"rev_qoq": 0.08558166521612987,
-"gross_margin": 0.5849812934259754,
-"gm_chg_yoy": 0.014965344462657959,
-"gm_chg_qoq": 0.00418639931515441,
-"op_margin": 0.32896846606093,
+"rev_yoy": 0.19319256224393322,
+"rev_qoq": 0.08295194508009152,
+"gross_margin": 0.5781827786582144,
+"gm_chg_yoy": 0.01499336800583495,
+"gm_chg_qoq": 0.005528316415651546,
+"op_margin": 0.32514527205493926,
 "dio": 147.9248591108328,
 "dio_chg": -7.8227981850172625,
 "capex": 87000000.0,
 "capex_yoy": -0.13,
-"fcf_margin": 0.31239978621058256,
-"fwd_pe": 13.88674,
-"eps_rev30": 0.0007758247977158739,
-"fetched": "2026-12-10"
+"fcf_margin": 0.3087691494981511,
+"fwd_pe": 14.859447,
+"eps_rev30": -0.0008840239111570503,
+"fetched": "2026-12-18"
 },
 "KLAC": {
 "quarter": "2026-09-30",
@@ -2727,26 +2751,26 @@
 "capex": 69337000.0,
 "capex_yoy": 0.6308832176878749,
 "fcf_margin": 0.18344673068814354,
-"fwd_pe": 28.38128,
+"fwd_pe": 33.012314,
 "eps_rev30": 0.3337489592673242,
-"fetched": "2026-12-10"
+"fetched": "2026-12-18"
 },
 "AMAT": {
-"quarter": "2026-07-31",
-"rev_yoy": 0.2482881402355519,
-"rev_qoq": 0.15233881163084706,
-"gross_margin": 0.5031267142073506,
-"gm_chg_yoy": 0.01531515573022102,
-"gm_chg_qoq": 0.004138092209878985,
-"op_margin": 0.3373560065825562,
-"dio": 131.8887171561051,
-"dio_chg": -13.761800128780095,
+"quarter": "2026-10-31",
+"rev_yoy": 0.5307352941176471,
+"rev_qoq": 0.14196379594075692,
+"gross_margin": null,
+"gm_chg_yoy": null,
+"gm_chg_qoq": null,
+"op_margin": null,
+"dio": null,
+"dio_chg": null,
 "capex": 707000000.0,
 "capex_yoy": 0.2106164383561644,
-"fcf_margin": 0.2556226001097093,
-"fwd_pe": 12.685727,
-"eps_rev30": 0.031691288784593485,
-"fetched": "2026-12-10"
+"fcf_margin": 0.22384474973580556,
+"fwd_pe": 13.170615,
+"eps_rev30": -0.0032745356016306015,
+"fetched": "2026-12-18"
 },
 "MRVL": {
 "quarter": "2026-07-31",
@@ -2778,9 +2802,9 @@
 "capex": 257697000.0,
 "capex_yoy": 0.3920462832417715,
 "fcf_margin": 0.3941830187976813,
-"fwd_pe": 15.275364,
-"eps_rev30": -0.003280570752443701,
-"fetched": "2026-12-10"
+"fwd_pe": 16.268211,
+"eps_rev30": -0.009009647664678377,
+"fetched": "2026-12-18"
 },
 "TSM": {
 "quarter": "2026-09-30",
@@ -2795,9 +2819,9 @@
 "capex": 448472395000.0,
 "capex_yoy": 0.5548023974302974,
 "fcf_margin": 0.3154125523243777,
-"fwd_pe": 14.304281,
-"eps_rev30": 0.0012828577280845632,
-"fetched": "2026-12-10"
+"fwd_pe": 15.2434225,
+"eps_rev30": 0.0016779779083346824,
+"fetched": "2026-12-18"
 },
 "AAPL": {
 "quarter": "2026-09-30",
@@ -2914,9 +2938,9 @@
 "capex": 19603000000.0,
 "capex_yoy": 1.818547807332854,
 "fcf_margin": -0.6841852487135506,
-"fwd_pe": 48.168774,
-"eps_rev30": 0.063962178200756,
-"fetched": "2026-12-10"
+"fwd_pe": 55.576828,
+"eps_rev30": 0.01948511507061612,
+"fetched": "2026-12-18"
 },
 "GOOGL": {
 "quarter": "2026-09-30",
@@ -2953,21 +2977,21 @@
 "fetched": "2026-12-12"
 },
 "COST": {
-"quarter": "2026-08-31",
-"rev_yoy": 0.11104275964529453,
-"rev_qoq": 0.3572532505281665,
-"gross_margin": 0.12736750833133104,
-"gm_chg_yoy": -0.0016890866823650597,
-"gm_chg_qoq": -0.00035662568826430596,
-"op_margin": 0.03970832506294203,
-"dio": 21.05187295734518,
-"dio_chg": -7.671578334125751,
+"quarter": "2026-11-30",
+"rev_yoy": null,
+"rev_qoq": null,
+"gross_margin": null,
+"gm_chg_yoy": null,
+"gm_chg_qoq": null,
+"op_margin": null,
+"dio": null,
+"dio_chg": null,
 "capex": 2207000000.0,
 "capex_yoy": 0.1225839267548321,
-"fcf_margin": 0.02587674853483489,
-"fwd_pe": 43.08194,
-"eps_rev30": 0.0006008825163110743,
-"fetched": "2026-12-10"
+"fcf_margin": null,
+"fwd_pe": 40.634323,
+"eps_rev30": -0.0068251043133431555,
+"fetched": "2026-12-18"
 },
 "CSCO": {
 "quarter": "2026-10-31",
@@ -2982,9 +3006,9 @@
 "capex": 502000000.0,
 "capex_yoy": 0.5541795665634675,
 "fcf_margin": 0.20818707133984987,
-"fwd_pe": 15.517967,
-"eps_rev30": 0.07734216999909282,
-"fetched": "2026-11-25"
+"fwd_pe": 20.699745,
+"eps_rev30": 0.0071322614962765485,
+"fetched": "2026-12-18"
 },
 "LLY": {
 "quarter": "2026-09-30",
@@ -3005,8 +3029,8 @@
 },
 "BRK-B": {
 "quarter": "2026-09-30",
-"rev_yoy": null,
-"rev_qoq": -0.0024769902871442095,
+"rev_yoy": 0.11240154993050577,
+"rev_qoq": 0.037708235109225274,
 "gross_margin": null,
 "gm_chg_yoy": null,
 "gm_chg_qoq": null,
@@ -3015,15 +3039,15 @@
 "dio_chg": null,
 "capex": 5506000000.0,
 "capex_yoy": null,
-"fcf_margin": 0.05744389546996845,
-"fwd_pe": 25.014221,
+"fcf_margin": 0.06393934517780912,
+"fwd_pe": 24.833652,
 "eps_rev30": 0.02704147980700289,
-"fetched": "2026-12-10"
+"fetched": "2026-12-18"
 },
 "JPM": {
 "quarter": "2026-09-30",
-"rev_yoy": 0.0805944432479,
-"rev_qoq": -0.05070763641867859,
+"rev_yoy": 0.08066426863678466,
+"rev_qoq": -0.12511552478769594,
 "gross_margin": null,
 "gm_chg_yoy": null,
 "gm_chg_qoq": null,
@@ -3033,9 +3057,9 @@
 "capex": null,
 "capex_yoy": null,
 "fcf_margin": 0.6609463445746632,
-"fwd_pe": 12.125574,
-"eps_rev30": 0.003682781802412327,
-"fetched": "2026-12-10"
+"fwd_pe": 11.734929,
+"eps_rev30": 0.002672343473952621,
+"fetched": "2026-12-18"
 },
 "V": {
 "quarter": "2026-09-30",

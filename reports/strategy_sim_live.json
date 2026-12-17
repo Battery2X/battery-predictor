@@ -2,23 +2,23 @@
  "TQQQ": {
   "period": [
    "2026-07-28",
-   "2026-12-15"
+   "2026-12-16"
   ],
   "up_pred_share": 1.0,
-  "edge_coverage": 0.41836734693877553,
+  "edge_coverage": 0.42424242424242425,
   "rules": {
    "HOLD": {
-    "days": 98,
-    "total": -0.13968229825766587,
+    "days": 99,
+    "total": -0.024973319497324287,
     "cagr": null,
-    "ann_vol": 0.8162310596093375,
+    "ann_vol": 0.8393016150729058,
     "mdd": -0.5109792194309859,
-    "longest_underwater_days": 48,
+    "longest_underwater_days": 49,
     "worst_day": -0.1891066860596783,
     "exposure": 1.0,
     "recovery_needed": 1.044902874753955,
     "vs_hold": {
-     "hold_total": -0.13968229825766587,
+     "hold_total": -0.024973319497324287,
      "hold_mdd": -0.5109792194309859,
      "daily_logdiff_ci": [
       0.0,
@@ -26,20 +26,20 @@
       0.0
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "PROB_GATE": {
-    "days": 98,
-    "total": -0.13968229825766587,
+    "days": 99,
+    "total": -0.024973319497324287,
     "cagr": null,
-    "ann_vol": 0.8162310596093375,
+    "ann_vol": 0.8393016150729058,
     "mdd": -0.5109792194309859,
-    "longest_underwater_days": 48,
+    "longest_underwater_days": 49,
     "worst_day": -0.1891066860596783,
     "exposure": 1.0,
     "recovery_needed": 1.044902874753955,
     "vs_hold": {
-     "hold_total": -0.13968229825766587,
+     "hold_total": -0.024973319497324287,
      "hold_mdd": -0.5109792194309859,
      "daily_logdiff_ci": [
       0.0,
@@ -47,41 +47,41 @@
       0.0
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "EDGE_GATE": {
-    "days": 41,
+    "days": 42,
     "total": 0.2295718299935905,
     "cagr": null,
-    "ann_vol": 0.5723626252049576,
+    "ann_vol": 0.5656731390063139,
     "mdd": -0.07599567371367655,
     "longest_underwater_days": 16,
     "worst_day": -0.0759956737136765,
-    "exposure": 0.14634146341463414,
+    "exposure": 0.14285714285714285,
     "recovery_needed": 0.08224601503665219,
     "vs_hold": {
-     "hold_total": -0.319951736160912,
+     "hold_total": -0.22927867236745247,
      "hold_mdd": -0.4418856551982874,
      "daily_logdiff_ci": [
-      0.014445305126388558,
-      -0.0009049056807148665,
-      0.03469398553423155
+      0.011121295633322212,
+      -0.001847565588558198,
+      0.033647847694968105
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "VOL_GATE": {
-    "days": 98,
-    "total": -0.13968229825766587,
+    "days": 99,
+    "total": -0.024973319497324287,
     "cagr": null,
-    "ann_vol": 0.8162310596093375,
+    "ann_vol": 0.8393016150729058,
     "mdd": -0.5109792194309859,
-    "longest_underwater_days": 48,
+    "longest_underwater_days": 49,
     "worst_day": -0.1891066860596783,
     "exposure": 1.0,
     "recovery_needed": 1.044902874753955,
     "vs_hold": {
-     "hold_total": -0.13968229825766587,
+     "hold_total": -0.024973319497324287,
      "hold_mdd": -0.5109792194309859,
      "daily_logdiff_ci": [
       0.0,
@@ -89,51 +89,51 @@
       0.0
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "CRASH_GATE": {
-    "days": 98,
-    "total": -0.0947700585701502,
+    "days": 99,
+    "total": 0.025927216302152223,
     "cagr": null,
-    "ann_vol": 0.5872983634413226,
+    "ann_vol": 0.6216391323741589,
     "mdd": -0.40094954040708475,
-    "longest_underwater_days": 48,
+    "longest_underwater_days": 49,
     "worst_day": -0.1891066860596783,
-    "exposure": 0.7551020408163265,
+    "exposure": 0.7575757575757576,
     "recovery_needed": 0.669308459723994,
     "vs_hold": {
-     "hold_total": -0.13968229825766587,
+     "hold_total": -0.024973319497324287,
      "hold_mdd": -0.5109792194309859,
      "daily_logdiff_ci": [
-      0.000519257639756925,
-      -0.005337703641011301,
-      0.007422089139832621
+      0.0005140126130927136,
+      -0.005183005762311277,
+      0.007653770221216506
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    }
   }
  },
  "SOXL": {
   "period": [
    "2026-07-28",
-   "2026-12-15"
+   "2026-12-16"
   ],
   "up_pred_share": 1.0,
-  "edge_coverage": 0.41836734693877553,
+  "edge_coverage": 0.42424242424242425,
   "rules": {
    "HOLD": {
-    "days": 98,
-    "total": -0.524633594879456,
+    "days": 99,
+    "total": -0.4038091020185197,
     "cagr": null,
-    "ann_vol": 1.835000681598296,
+    "ann_vol": 1.869952236516538,
     "mdd": -0.8120168116051879,
-    "longest_underwater_days": 49,
+    "longest_underwater_days": 50,
     "worst_day": -0.3870726043066261,
     "exposure": 1.0,
     "recovery_needed": 4.319624635261254,
     "vs_hold": {
-     "hold_total": -0.524633594879456,
+     "hold_total": -0.4038091020185197,
      "hold_mdd": -0.8120168116051879,
      "daily_logdiff_ci": [
       0.0,
@@ -141,20 +141,20 @@
       0.0
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "PROB_GATE": {
-    "days": 98,
-    "total": -0.524633594879456,
+    "days": 99,
+    "total": -0.4038091020185197,
     "cagr": null,
-    "ann_vol": 1.835000681598296,
+    "ann_vol": 1.869952236516538,
     "mdd": -0.8120168116051879,
-    "longest_underwater_days": 49,
+    "longest_underwater_days": 50,
     "worst_day": -0.3870726043066261,
     "exposure": 1.0,
     "recovery_needed": 4.319624635261254,
     "vs_hold": {
-     "hold_total": -0.524633594879456,
+     "hold_total": -0.4038091020185197,
      "hold_mdd": -0.8120168116051879,
      "daily_logdiff_ci": [
       0.0,
@@ -162,41 +162,41 @@
       0.0
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "EDGE_GATE": {
-    "days": 41,
+    "days": 42,
     "total": -0.19570715168669495,
     "cagr": null,
-    "ann_vol": 1.7816749866559034,
+    "ann_vol": 1.7603386140376658,
     "mdd": -0.4314848574571166,
-    "longest_underwater_days": 24,
+    "longest_underwater_days": 25,
     "worst_day": -0.3183223028510947,
-    "exposure": 0.43902439024390244,
+    "exposure": 0.42857142857142855,
     "recovery_needed": 0.758968099824306,
     "vs_hold": {
-     "hold_total": -0.5470058920258971,
+     "hold_total": -0.4318677948120563,
      "hold_mdd": -0.7123428076413915,
      "daily_logdiff_ci": [
-      0.014002056666752796,
-      -0.01376753526054281,
-      0.05040182918705512
+      0.008276411781078177,
+      -0.015641880979005353,
+      0.050468067089996696
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "VOL_GATE": {
-    "days": 98,
-    "total": -0.524633594879456,
+    "days": 99,
+    "total": -0.4038091020185197,
     "cagr": null,
-    "ann_vol": 1.835000681598296,
+    "ann_vol": 1.869952236516538,
     "mdd": -0.8120168116051879,
-    "longest_underwater_days": 49,
+    "longest_underwater_days": 50,
     "worst_day": -0.3870726043066261,
     "exposure": 1.0,
     "recovery_needed": 4.319624635261254,
     "vs_hold": {
-     "hold_total": -0.524633594879456,
+     "hold_total": -0.4038091020185197,
      "hold_mdd": -0.8120168116051879,
      "daily_logdiff_ci": [
       0.0,
@@ -204,51 +204,51 @@
       0.0
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "CRASH_GATE": {
-    "days": 98,
-    "total": -0.42406594064734393,
+    "days": 99,
+    "total": -0.2776800372830135,
     "cagr": null,
-    "ann_vol": 0.9529292845962604,
+    "ann_vol": 1.0327639044110868,
     "mdd": -0.5659891605245955,
-    "longest_underwater_days": 86,
+    "longest_underwater_days": 87,
     "worst_day": -0.1698407612236818,
-    "exposure": 0.5102040816326531,
+    "exposure": 0.5151515151515151,
     "recovery_needed": 1.304089919064499,
     "vs_hold": {
-     "hold_total": -0.524633594879456,
+     "hold_total": -0.4038091020185197,
      "hold_mdd": -0.8120168116051879,
      "daily_logdiff_ci": [
-      0.0019582376324105704,
-      -0.014659516668282762,
-      0.023885886482399424
+      0.001938457454305413,
+      -0.015460010521197883,
+      0.023792991151558314
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    }
   }
  },
  "SPXL": {
   "period": [
    "2026-07-28",
-   "2026-12-15"
+   "2026-12-16"
   ],
-  "up_pred_share": 0.9897959183673469,
-  "edge_coverage": 0.41836734693877553,
+  "up_pred_share": 0.98989898989899,
+  "edge_coverage": 0.42424242424242425,
   "rules": {
    "HOLD": {
-    "days": 98,
-    "total": -0.21960554447485225,
+    "days": 99,
+    "total": -0.1423400025631616,
     "cagr": null,
-    "ann_vol": 0.5565163013486262,
+    "ann_vol": 0.576402359916557,
     "mdd": -0.34544882711204294,
-    "longest_underwater_days": 48,
+    "longest_underwater_days": 49,
     "worst_day": -0.1313074288890879,
     "exposure": 1.0,
     "recovery_needed": 0.527764430682909,
     "vs_hold": {
-     "hold_total": -0.21960554447485225,
+     "hold_total": -0.1423400025631616,
      "hold_mdd": -0.34544882711204294,
      "daily_logdiff_ci": [
       0.0,
@@ -256,62 +256,62 @@
       0.0
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "PROB_GATE": {
-    "days": 98,
-    "total": -0.1279922070472198,
+    "days": 99,
+    "total": -0.041656182749898685,
     "cagr": null,
-    "ann_vol": 0.531098183190464,
+    "ann_vol": 0.551662523803049,
     "mdd": -0.26860868935749593,
-    "longest_underwater_days": 48,
+    "longest_underwater_days": 49,
     "worst_day": -0.1313074288890879,
-    "exposure": 0.9897959183673469,
+    "exposure": 0.98989898989899,
     "recovery_needed": 0.3672571514713947,
     "vs_hold": {
-     "hold_total": -0.21960554447485225,
+     "hold_total": -0.1423400025631616,
      "hold_mdd": -0.34544882711204294,
      "daily_logdiff_ci": [
-      0.0011326413946475588,
+      0.0011212005724794015,
       0.0,
-      0.0033979241839426763
+      0.003391631731750037
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "EDGE_GATE": {
-    "days": 41,
+    "days": 42,
     "total": -0.022415386818161798,
     "cagr": null,
-    "ann_vol": 0.08864184833658022,
+    "ann_vol": 0.0875898692935794,
     "mdd": -0.033896505421605605,
-    "longest_underwater_days": 41,
+    "longest_underwater_days": 42,
     "worst_day": -0.0338965054216056,
-    "exposure": 0.04878048780487805,
+    "exposure": 0.047619047619047616,
     "recovery_needed": 0.03508579113089527,
     "vs_hold": {
-     "hold_total": -0.3032832991942903,
+     "hold_total": -0.2343025509770913,
      "hold_mdd": -0.32668114919239954,
      "daily_logdiff_ci": [
-      0.008261121362511828,
-      -0.002911692734463914,
-      0.0220322138922283
+      0.0058166126752796764,
+      -0.0034636726058330275,
+      0.021342469306475587
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "VOL_GATE": {
-    "days": 98,
-    "total": -0.21960554447485225,
+    "days": 99,
+    "total": -0.1423400025631616,
     "cagr": null,
-    "ann_vol": 0.5565163013486262,
+    "ann_vol": 0.576402359916557,
     "mdd": -0.34544882711204294,
-    "longest_underwater_days": 48,
+    "longest_underwater_days": 49,
     "worst_day": -0.1313074288890879,
     "exposure": 1.0,
     "recovery_needed": 0.527764430682909,
     "vs_hold": {
-     "hold_total": -0.21960554447485225,
+     "hold_total": -0.1423400025631616,
      "hold_mdd": -0.34544882711204294,
      "daily_logdiff_ci": [
       0.0,
@@ -319,28 +319,28 @@
       0.0
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    },
    "CRASH_GATE": {
-    "days": 98,
+    "days": 99,
     "total": -0.21990620334031108,
     "cagr": null,
-    "ann_vol": 0.4438336758692429,
+    "ann_vol": 0.4415993322439924,
     "mdd": -0.3249891147066657,
-    "longest_underwater_days": 48,
+    "longest_underwater_days": 49,
     "worst_day": -0.1306292334758728,
-    "exposure": 0.8469387755102041,
+    "exposure": 0.8383838383838383,
     "recovery_needed": 0.4814575909623111,
     "vs_hold": {
-     "hold_total": -0.21960554447485225,
+     "hold_total": -0.1423400025631616,
      "hold_mdd": -0.34544882711204294,
      "daily_logdiff_ci": [
-      -3.932035554118075e-06,
-      -0.00463976615615671,
-      0.004796943273750523
+      -0.0009575109392478997,
+      -0.004818212131077009,
+      0.004473501972490166
      ]
     },
-    "post_registration_days": 14
+    "post_registration_days": 15
    }
   }
  }
