@@ -265,12 +265,32 @@ def restyle(sections, summaries, risk, now_kst, headlines=None, stale=None, tran
         top = glance(summaries, risk, now_kst, drivers, ctx, event, stale)
         if not top:
             return sections
+        nx = (risk or {}).get("_next_event") if isinstance(risk, dict) else None
+        if nx:      # v48: 다음 큰 일정(한국시간)을 한눈 요약 안에
+            foot = "<i>아래 상세는 눌러서 펼칩니다.</i>"
+            top = top.replace(foot, nx + "\n" + foot) if foot in top else top + "\n" + nx
         out = [top]
+        why = None
+        try:        # v48: 무슨 일이 있었나 — 지수를 움직인 종목 + 같은 기간의 공시·뉴스 + 엇갈린 의견(접지 않고 바로 보이게)
+            import source_events as _se
+            why = _se.why_section((risk or {}).get("_events") if isinstance(risk, dict) else None, drivers,
+                                  translate=lambda ts: translate_ko(ts, getter=translate_getter))
+        except Exception:
+            why = None
+        if why:
+            out.append(why)
+        # v48: 요약 → 무슨 일이 있었나 → 다음 일정 → 나머지 상세 순서
+        sections = [sections[0]] + sorted(sections[1:], key=lambda s: 0 if "앞으로 14일 일정" in s else 1)
         card = event_card(event, summaries, risk, pd.Timestamp(now_kst).date())
         if card:
             out.append(card)
         for sec in sections[1:]:                      # sections[0] = 기존 머리말(한눈 요약이 대신함)
+            if "앞으로 14일 일정" in sec:
+                out.append(sec)                           # v48: 일정은 접지 않는다
+                continue
             if "WSJ 마켓 헤드라인" in sec:
+                if why:
+                    continue                              # '무슨 일이 있었나'에 이미 들어 있음
                 hs = headline_section(headlines, getter=translate_getter)
                 sec = hs or sec
             if "오늘의 결론" in sec and "신호 신뢰도: 낮음" in sec:

@@ -79,7 +79,22 @@ def run():
     now_kst = datetime.now(KST)
     summaries, stale = load_summaries()
     hot, hot_age = load_hot_issues()
-    events = upcoming_events(MARKET_EVENTS, STOCK_EARNINGS_DATES, today=now_kst.date(), window=14)
+    earnings = {}      # v48: 수동 실적일이 지났으면 실적 캘린더 값으로 보완
+    try:
+        import common as _cm
+        earnings = {t: _cm.next_earnings_date(t, now_kst.date()) for t in STOCK_EARNINGS_DATES}
+    except Exception as e:
+        print(f"⚠️ 실적일 보완 실패(무시): {e}")
+    earnings = {t: d for t, d in earnings.items() if d} or STOCK_EARNINGS_DATES
+    events = upcoming_events(MARKET_EVENTS, earnings, today=now_kst.date(), window=14)
+    cal, cal_events = {}, []
+    try:      # v48: 공식 경제 일정(연준·BLS·BEA)을 자동으로 합친다
+        import source_events as _se
+        cal = _se.load_calendar()
+        cal_events = _se.scheduled_events(cal, now_kst)
+        events = _se.merge_events(events, cal_events, now_kst)
+    except Exception as e:
+        print(f"⚠️ 공식 일정 합치기 실패(무시): {e}")
     btc = fetch_btc_context()
     headlines = fetch_news_headlines()
 
@@ -88,7 +103,11 @@ def run():
 
     try:
         from easy_report import calendar_staleness
-        cw = calendar_staleness(MARKET_EVENTS, STOCK_EARNINGS_DATES, today=now_kst.date())
+        import source_events as _se
+        _fut = {**MARKET_EVENTS, **{d: {} for ds in (cal.get('dates') or {}).values() for d in ds}}
+        cw = calendar_staleness(_fut, earnings, today=now_kst.date())
+        _w = _se.calendar_warning(cal, now_kst.date())
+        cw = list(cw or []) + ([_w] if _w else [])
         if cw:
             risk['_calendar_warn'] = cw
     except Exception as e:
@@ -112,6 +131,16 @@ def run():
             risk['_drivers'] = _ed.collect(_cm.LOG_DIR, _cm.REPORT_DIR, today=now_kst.date())
     except Exception as e:
         print(f"⚠️ ETF 드라이버 수집 실패(무시): {e}")
+
+    try:      # v48: 원출처 이벤트(SEC 공시·뉴스·의견 변경). 모델 입력 아님, 표시 + logs/source_events.csv 기록
+        import common as _cm
+        import source_events as _se
+        if isinstance(risk, dict):
+            _pd = [it.get('price_date') for d in (summaries or {}).values() for it in d.get('items', []) if it.get('price_date')]
+            risk['_events'] = _se.collect(risk.get('_drivers'), now_kst, price_date=max(_pd) if _pd else None, log_dir=_cm.LOG_DIR)
+            risk['_next_event'] = _se.next_line(cal_events, now_kst)
+    except Exception as e:
+        print(f"⚠️ 원출처 이벤트 단계 실패(무시): {e}")
 
     try:      # v34: 방향 성적표(항상상승 기준선·Brier·독립 구간 수)를 reports/ 에 저장. 로그는 읽기만 함(실패해도 무시)
         import common as _cm
