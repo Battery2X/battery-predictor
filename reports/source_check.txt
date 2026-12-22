@@ -1,4 +1,4 @@
-원출처 접속 점검 2026-12-22T14:10:55Z
+원출처 접속 점검 2026-12-22T14:13:05Z
 SEC NVDA: 이름 NVIDIA CORP · 일치 True · 시각표기 UTC · 공시 87건 · 최근 10-Q  2026-12-09T21:41:29Z
 SEC AMD: 이름 ADVANCED MICRO DEVICES INC · 일치 True · 시각표기 UTC · 공시 148건 · 최근 8-K 5.02 2026-12-08T21:09:08Z
 SEC AVGO: 이름 Broadcom Inc. · 일치 True · 시각표기 UTC · 공시 158건 · 최근 10-K  2026-12-16T21:55:54Z
@@ -26,5 +26,13 @@ CNBC: 30건 · 최신 2026-12-22T12:54:40Z · 분류 {'other': 21, 'policy': 4, 
 CNBC: 30건 · 최신 2026-12-22T13:02:22Z · 분류 {'earnings': 1, 'other': 17, 'policy': 3, 'rates': 8, 'people': 1}
 WSJ: 61건 · 최신 2026-12-22T13:35:00Z · 분류 {'other': 43, 'rating': 1, 'deal': 2, 'earnings': 4, 'rates': 2, 'funding': 3, 'policy': 6}
 Yahoo NVDA: 20건 · 최신 2026-12-22T14:00:02Z · 분류 {'other': 15, 'policy': 1, 'rating': 2, 'supply': 1, 'funding': 1}
-Yahoo MU: 19건 · 최신 2026-12-22T13:59:37Z · 분류 {'other': 10, 'policy': 5, 'earnings': 2, 'funding': 1, 'people': 1}
-종류별: {('filing', 'report'): 3, ('filing', 'people'): 2, ('filing', 'late'): 1, ('filing', 'earnings'): 2, ('fed', 'rates'): 1, ('news', 'policy'): 5, ('news', 'people'): 4, ('news', 'deal'): 1, ('news', 'other'): 21, ('news', 'rates'): 1, ('news', 'rating'): 1, ('news', 'earnings'): 1, ('news', 'funding'): 1}
+Yahoo MU: 19건 · 최신 2026-12-22T13:59:37Z · 분류 {'other': 9, 'funding': 2, 'policy': 5, 'earnings': 2, 'people': 1}
+종류별: {('filing', 'report'): 3, ('filing', 'people'): 2, ('filing', 'late'): 1, ('filing', 'earnings'): 2, ('fed', 'rates'): 1, ('news', 'policy'): 5, ('news', 'people'): 4, ('news', 'deal'): 1, ('news', 'other'): 20, ('news', 'rates'): 1, ('news', 'rating'): 1, ('news', 'funding'): 2, ('news', 'earnings'): 1}
+  공시 NVDA 2026-12-09T21:41:29Z report · 10-Q 분기보고서 · https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm
+  공시 NVDA 2026-12-09T21:39:34Z people · 8-K 임원·이사 변경 · https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm
+  공시 NVDA 2026-12-04T21:45:13Z late · NT 10-Q 10-Q 제출 지연 통보 · https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm
+  공시 NVDA 2026-11-23T13:57:54Z people · 8-K 임원·이사 변경 · https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm
+  공시 MU 2026-12-18T00:07:14Z report · 10-Q 분기보고서 · https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm
+  공시 MU 2026-12-17T21:02:00Z earnings · 8-K 실적 발표 · https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm
+  공시 AVGO 2026-12-16T21:55:54Z report · 10-K 연간보고서 · https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm
+  공시 AVGO 2026-12-09T21:17:56Z earnings · 8-K 실적 발표 · 기타 중요 사항 · https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm
