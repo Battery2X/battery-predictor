@@ -237,7 +237,7 @@ def parse_filings(r, symbol, cik, forms=SEC_FORMS):
 def filing_label(form, items):
     """(분류, 한국어 설명). 여러 항목이면 중요한 것부터 두 개."""
     if form.startswith("NT "):
-        return "late", f"{form[3:]} 제출 지연 통보"
+        return "late", "정기보고서 제출 지연 통보"
     if form in ("10-Q", "10-K"):
         return "report", "분기보고서" if form == "10-Q" else "연간보고서"
     known = [SEC_ITEMS[k] for k in SEC_ITEMS if k in items]
