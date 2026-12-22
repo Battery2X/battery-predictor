@@ -522,6 +522,7 @@ def check(report_dir="reports"):
             lines.append(f"{n}: 실패 {type(e).__name__} {getattr(e, 'code', '')}")
     ev = fetch_filings(["NVDA", "MU", "AVGO"], since) + fetch_news(["NVDA", "MU", "AVGO"], now - timedelta(days=3), now)
     lines.append("종류별: " + str(dict(Counter((e["kind"], e["category"]) for e in ev))))
+    lines += [f"  공시 {e['symbol']} {_iso(e['published'])} {e['category']} · {e['title']} · {e['ref']}" for e in ev if e["kind"] == "filing"]
     os.makedirs(report_dir, exist_ok=True)
     text = "\n".join(lines) + "\n"
     with open(os.path.join(report_dir, "source_check.txt"), "w", encoding="utf-8") as f:
