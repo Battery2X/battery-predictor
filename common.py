@@ -65,6 +65,26 @@ STOCK_EARNINGS_DATES = {
 }
 
 
+def next_earnings_date(ticker, ref_date, report_dir=None):
+    """
+    ref_date 기준 다음 실적일. 수동값(STOCK_EARNINGS_DATES)이 아직 안 지났으면 그대로 쓰고,
+    지났으면 매일 갱신되는 실적 캘린더(reports/drivers_state.json, 추정일 포함)에서 찾는다. 둘 다 없으면 수동값(없으면 None).
+    예측 확률·피처에는 쓰이지 않고, 실적 임박 표시(경고문·near_earnings 기록)에만 쓰인다 (v48).
+    """
+    manual = STOCK_EARNINGS_DATES.get(ticker)
+    try:
+        ref = pd.Timestamp(ref_date).normalize()
+        if manual and pd.Timestamp(manual) >= ref:
+            return manual
+        with open(os.path.join(report_dir or REPORT_DIR, 'drivers_state.json'), encoding='utf-8') as f:
+            auto = ((json.load(f).get('earnings') or {}).get('dates') or {}).get(ticker)
+        if auto and pd.Timestamp(auto) >= ref:
+            return str(pd.Timestamp(auto).date())
+    except Exception:
+        pass
+    return manual
+
+
 def earnings_proximity_warning(ticker, window_days=5, ref_date=None):
     """
     종목의 다음 실적 발표가 임박했으면 경고 문자열을 반환한다.
@@ -73,10 +93,6 @@ def earnings_proximity_warning(ticker, window_days=5, ref_date=None):
     가이던스 변화·리스크 요인을 따로 확인하라고 안내한다.
     반환: 경고 문자열 또는 None (임박하지 않음)
     """
-    date_str = STOCK_EARNINGS_DATES.get(ticker)
-    if not date_str:
-        return None
-    earnings_date = pd.Timestamp(date_str)
     # v33: 기준일은 '예측에 쓴 마지막 종가일'(ref_date). 이전엔 실행 시각(UTC 달력일)을 써서, 실적이 미국 마감 후
     # 발표되는 날의 종가 기준 예측(= 다음날 실적 반응을 맞히는 예측)이 D-(-1)로 계산돼 경고·near_earnings 에서 빠졌다
     # (실제 로그: TSLA 10/21, AAPL 10/29 종가 기준 행이 near_earnings=0). ref_date 가 없으면 기존 동작 그대로.
@@ -86,7 +102,10 @@ def earnings_proximity_warning(ticker, window_days=5, ref_date=None):
             today = today.tz_localize(None)
     except Exception:
         today = pd.Timestamp.now().normalize()
-    days_left = (earnings_date - today).days
+    date_str = next_earnings_date(ticker, today)
+    if not date_str:
+        return None
+    days_left = (pd.Timestamp(date_str) - today).days
     if 0 <= days_left <= window_days:
         return (f"🚨 실적 발표 D-{days_left} ({date_str}) — 이 구간은 정량 모델(가격 패턴)의 "
                 f"신뢰도가 원래 낮음. 클로드 프로젝트/스킬로 가이던스·리스크 변화 등 정성 분석을 "
