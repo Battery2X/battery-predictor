@@ -788,3 +788,34 @@
 - 12/31(목): 연말 — 2026년 마감 성과 정리. 1/1 휴장.
 
 출처: [CNBC 12/27](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html) · [TipRanks 12/28](https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins) · [Swingfolio 12/28](https://swingfolio.com/daily/us/2026-12-28/morning)
+
+## 2026-12-29 (화) — Day 24
+**어제 성과** (equity.csv 마지막 두 행)
+- 12/24 $102,112 → 12/28 $102,145 (전 거래일 대비 +0.03%, 누적 +2.15%, 고점 대비 -0.43%)
+- 12/28 지수(logs/universe_daily.csv 종가): SPY -0.22%(738.58), QQQ -0.32%(678.67), SMH +0.72%(451.88)
+- 누적(reports/paper_status.txt): SPY +2.26%, QQQ +4.25%, SMH -1.80%, SPY50+현금50 +1.13% → SPY 대비 -0.11%p, QQQ 대비 -2.10%p, SMH 대비 +3.95%p, SPY50+현금50 대비 +1.02%p.
+- 장전 반도체 -2~4%(Day 23)는 정규장에서 회복(SMH +0.7%, AVGO +1.4%, MU -1.8%). 평균단가 대비 -12% 이하 종목 없음(TSM -3.6%가 가장 낮음). 반도체 묶음 29.4%.
+
+**시장 요약** (StockTitan 12/29 장전, Longbridge·Matrix News CME FedWatch)
+1. 12/29 장전: SPY 보합, QQQ -0.2%, SMH -0.8%, AMD -1.1%. 10년물 장중 5.105%까지 올랐다가 5.06%(12/28 종가 5.036%). WTI 약 $79.8.
+2. 수출통제법: 대통령이 서명 없이 발효 허용. 중국 외교부 "단호한 대응 조치" 경고. 쿠바: 유엔 안보리 회의 오늘 10:00 ET, 미 항공사 쿠바 영공 운항 중단 연장.
+3. CME FedWatch 1월 인상 확률 약 85~86%(Longbridge·Matrix News, 12월 말). FOMC 의사록 12/30. VIX·공포탐욕 지수는 확인 못 함.
+
+**판단: 변경 없음 (새 주문 없음)**
+- 현금 추가 투입: 보류 조건(1월 인상 확률 80% 이상, 현재 약 85%) 유지 → 투입 안 함.
+- 축소 조건 점검: '1월 인상 확률 90% 이상 + 10년물 5.2% 초과 동시' → 둘 다 미달(85%, 5.06~5.1%). 다만 10년물이 5.2%에 0.1%p 안쪽까지 접근 — 가장 가까운 기준.
+- 반도체: 수출통제법 발효·중국 보복 경고에도 보유 기업 매출 영향 공시 없음 → 축소 조건 미충족.
+- 반대 논리: 금리가 계속 오르는데(10년물 5.1%) 주식 70%를 유지하는 것은 위험을 키울 수 있음. 그러나 고점 대비 -0.43%로 방어 규칙과 거리가 멀고, 사전 축소 조건이 아직 성립하지 않음.
+- 우리 모델 참고(근거 아님, 12/28 기준): top20 공식 바구니 교체(AMZN·AVGO·MRVL) / 교차종목 강세 TER·AMAT·LRCX·MP·ASML, 약세 ADBE·TSLA·AMZN·MSFT·GOOGL. 등록 후 20거래일 RankIC +2.9, 방향 적중 54.7% — 표본 너무 적음.
+
+**주문**: 없음 (orders_pending.json 빈 상태 유지, 덮어쓴 주문 없음).
+
+**다음 행동 기준**
+- 12/30 FOMC 의사록: 1월 인상 확률 90% 이상으로 오르고 10년물 5.2% 초과 → 투자 70% → 60% 축소 검토(반도체부터, 반도체 30% → 25%). 의사록이 덜 매파적이어서 확률이 80% 미만 → 현금 최대 10%p 투입 검토(비반도체).
+- 수출통제법·중국 보복: 중국이 보유 기업(AMD·TSM·AVGO·MU) 대상 제재·조사를 발표하거나 회사가 매출 영향을 공시하면 해당 종목 절반 축소.
+- 쿠바: 확전으로 VIX 30 이상 → 추가 투입 보류 + 고점 대비 -8%($94,379 이하) 규칙 감시.
+- 평균단가 대비 -12% 이하 종목 → 축소 여부 기록. MU 3% 유지. TSM -18%(약 296) 또는 회사 차원 제재 → 4%.
+- NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%).
+- 12/31(목): 2026년 마감 성과 정리. 1/1 휴장.
+
+출처: [StockTitan 12/29](https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026) · [Longbridge FedWatch](https://longbridge.com/en/news/309710852) · [Matrix News](https://web.matrixnews.in/news/f2jk4pngrd6bo/markets-put-chance-of-a-january-fed-rate-hike-at-86-percent)
