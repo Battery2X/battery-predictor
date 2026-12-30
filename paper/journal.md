@@ -819,3 +819,35 @@
 - 12/31(목): 2026년 마감 성과 정리. 1/1 휴장.
 
 출처: [StockTitan 12/29](https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026) · [Longbridge FedWatch](https://longbridge.com/en/news/309710852) · [Matrix News](https://web.matrixnews.in/news/f2jk4pngrd6bo/markets-put-chance-of-a-january-fed-rate-hike-at-86-percent)
+
+## 2026-12-30 (수) — Day 25
+**어제 성과** (equity.csv 마지막 두 행)
+- 12/28 $102,145 → 12/29 $101,432 (전 거래일 대비 -0.70%, 누적 +1.43%, 고점 대비 -1.13%)
+- 12/29 지수(logs/universe_daily.csv 종가): SPY -0.31%(736.27), QQQ -0.58%(674.72), SMH -1.74%(444.03)
+- 누적(reports/paper_status.txt): SPY +1.94%, QQQ +3.64%, SMH -3.51%, SPY50+현금50 +0.97% → SPY 대비 -0.50%p, QQQ 대비 -2.21%p, SMH 대비 +4.94%p, SPY50+현금50 대비 +0.46%p.
+- 보유 종목(같은 출처): MU -4.5%(712.35), TSM -1.6%, AVGO -1.5%, AMD -1.5%. 평균단가 대비: TSM -5.1%, SMH -3.1%, MU +0.7% → -12% 이하 종목 없음. 반도체 묶음 29.1%.
+
+**시장 요약** (Motley Fool 12/29, Premarket Daily 12/30)
+1. 12/29: S&P 500 -0.34%(7,393.40), 나스닥 -0.61%, 다우 -0.05%. MU -4.54%(메모리 가격 상승 둔화 우려), 7년물 입찰 약세. Google Gemini 코드 해킹 보도로 사이버보안주 상승.
+2. 금리: 10년물 12/29 약 5.06%, 12/30 새벽 5.0785%. CME 1월 25bp 인상 확률 85%(CNBC 인용). FOMC 의사록 오늘 14:00 ET — 오늘 판단(10:47 ET) 이후 발표.
+3. 12/30 선물 보합~소폭 상승. 반도체: MU·QCOM이 대중 수출통제 강화 우려로 약세(Premarket Daily). VIX·공포탐욕 지수는 확인 못 함.
+
+**판단: 변경 없음 (새 주문 없음)**
+- 현금 추가 투입: 보류 조건(1월 인상 확률 80% 이상, 85%) 유지.
+- 축소 조건(인상 확률 90% 이상 + 10년물 5.2% 초과 동시): 85%·5.08%로 둘 다 미달.
+- 의사록은 오늘 장중 14:00 발표라, 오늘 주문하면 의사록 반응이 섞인 종가로 체결되지만 의사록 내용을 모른 채 결정하게 됨 → 의사록을 보고 내일(12/31) 판단.
+- MU: 실적(12/17)이 아닌 가격 하락(메모리 가격 둔화 우려)이라 사전 축소 조건(다음 분기 가이던스 미달) 미해당. 평균단가 근처(+0.7%)로 내려온 것만 기록.
+- 반대 논리: 2거래일 연속 하락에 금리 5% 고착, 반도체 정책 위험이 겹쳐 SPY 대비 -0.5%p로 다시 뒤처짐. 그러나 차이의 대부분은 반도체 29%이고, 이는 상한 안의 의도된 노출.
+- 우리 모델 참고(근거 아님, 12/29 기준): top20 상위 MRVL·MU·AVGO / 교차종목 강세 TER·MRVL·AMAT·AVGO·CRWD, 약세 ORCL·AMD·AMZN·NOW·MP. 등록 후 21거래일 RankIC +0.8, 방향 적중 52.9% — 표본 너무 적음.
+
+**주문**: 없음 (orders_pending.json 빈 상태 유지, 덮어쓴 주문 없음).
+
+**다음 행동 기준**
+- FOMC 의사록(오늘 14:00): 다수 위원이 1월 추가 인상을 지지하고 인상 확률이 90% 이상 + 10년물 5.2% 초과 → 투자 70% → 60% 축소 검토(반도체 30% → 25%부터). 의사록이 신중론 쪽이라 확률이 80% 미만 → 현금 최대 10%p 투입 검토(비반도체).
+- 수출통제법·중국 보복: 보유 기업 대상 제재·조사 또는 매출 영향 공시 → 해당 종목 절반 축소.
+- MU 3% 유지(다음 분기 가이던스 미달 시 0%). TSM -18%(약 296) 또는 회사 차원 제재 → 4%.
+- 평균단가 대비 -12% 이하 종목 → 축소 여부 기록. 고점 대비 -8%($94,379 이하) → 투자 비중 50% 이하.
+- NVDA 재진입: 조사 결과 공개 + 중대한 결함 해소 계획 전에는 안 함(그때도 최대 5%).
+- 12/31(목): 2026년 마감 성과 정리. 1/1 휴장.
+
+출처: [Motley Fool 12/29](https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/) · [Premarket Daily 12/30](https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/)
